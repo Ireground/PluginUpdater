@@ -85,7 +85,7 @@ class UpdaterContext : ApplicationContext
 
             tray = new NotifyIcon
             {
-                Icon = MainForm.LoadIcon(),
+                Icon = PluginUpdater.MainForm.LoadIcon(),
                 Text = $"PluginUpdater — {n} update{(n == 1 ? "" : "s")}",
                 Visible = true,
                 ContextMenuStrip = new ContextMenuStrip(),

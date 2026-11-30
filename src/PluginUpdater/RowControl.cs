@@ -209,7 +209,7 @@ public class RowControl : Control
 /// <summary>Section title ("Plugins", "Apps").</summary>
 public class SectionHeader : Control
 {
-    public string Right = "";
+    public string RightText = "";
     public SectionHeader(string text)
     {
         Text = text;
@@ -223,6 +223,6 @@ public class SectionHeader : Control
     {
         var g = e.Graphics;
         Theme.TextIn(g, Text.ToUpperInvariant(), Theme.UI(9f, FontStyle.Bold), Theme.Blue, new RectangleF(Theme.S(14), Theme.S(12), Width, Theme.S(24)));
-        Theme.TextIn(g, Right, Theme.UI(8.5f), Theme.Dim, new RectangleF(0, Theme.S(12), Width - Theme.S(18), Theme.S(24)), ContentAlignment.MiddleRight);
+        Theme.TextIn(g, RightText, Theme.UI(8.5f), Theme.Dim, new RectangleF(0, Theme.S(12), Width - Theme.S(18), Theme.S(24)), ContentAlignment.MiddleRight);
     }
 }

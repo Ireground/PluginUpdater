@@ -221,11 +221,11 @@ public class MainForm : Form
                 .OrderBy(i => StatusOrder(i.Status)).ThenBy(i => i.DisplayName, StringComparer.OrdinalIgnoreCase).ToList();
             if (visible.Count == 0) return;
             int upd = visible.Count(i => !st.IsSkipped(i.Repo) && i.Status is ItemStatus.UpdateAvailable or ItemStatus.Unknown);
-            ordered.Add(new SectionHeader(name) { Right = $"{visible.Count} total · {upd} to update" });
+            ordered.Add(new SectionHeader(name) { RightText = $"{visible.Count} total · {upd} to update" });
             foreach (var it in visible)
             {
                 var r = new RowControl(it) { Skipped = st.IsSkipped(it.Repo) };
-                st.Installed.TryGetValue(it.Repo, out r.Record);
+                st.Installed.TryGetValue(it.Repo, out var recd); r.Record = recd;
                 r.SkipToggled += OnSkip;
                 r.PrimaryClicked += async row => await OnPrimary(row);
                 r.RollBackClicked += async row => await OnRollBack(row);
