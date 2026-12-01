@@ -1,5 +1,6 @@
 // PluginShot: loads a VST3 like a DAW, opens its editor, saves a PNG of it.
-// Usage: PluginShot.exe <outDir> <path\to\Plugin.vst3>
+// Usage: PluginShot.exe <out.png> <path\to\Plugin.vst3>
+// (a .vst3 holding several plugins saves out.png, out-2.png, ...)
 #include <juce_audio_processors/juce_audio_processors.h>
 #include <juce_gui_basics/juce_gui_basics.h>
 #include <vector>
@@ -41,11 +42,11 @@ static bool savePng (const std::vector<unsigned char>& bgra, int w, int h, const
 
 int main (int argc, char* argv[])
 {
-    if (argc < 3) { std::puts ("usage: PluginShot <outDir> <plugin.vst3>"); return 2; }
+    if (argc < 3) { std::puts ("usage: PluginShot <out.png> <plugin.vst3>"); return 2; }
     juce::ScopedJuceInitialiser_GUI init;
-    juce::File outDir (juce::String (juce::CharPointer_UTF8 (argv[1])));
-    outDir.createDirectory();
-    juce::String path (juce::CharPointer_UTF8 (argv[2]));
+    const juce::File outFile { juce::String::fromUTF8 (argv[1]) };
+    outFile.getParentDirectory().createDirectory();
+    const juce::String path { juce::String::fromUTF8 (argv[2]) };
 
     juce::VST3PluginFormat fmt;
     juce::OwnedArray<juce::PluginDescription> types;
@@ -81,8 +82,8 @@ int main (int argc, char* argv[])
             ok = captureWindow (ed->getWindowHandle(), true, px, w, h) && ! looksBlank (px);
         }
 
-        auto safe = juce::File::createLegalFileName (desc->name);
-        auto file = outDir.getChildFile (safe + ".png");
+        auto file = saved == 0 ? outFile
+                               : outFile.getSiblingFile (outFile.getFileNameWithoutExtension() + "-" + juce::String (saved + 1) + ".png");
         if (w > 0 && h > 0 && savePng (px, w, h, file))
         {
             std::printf ("saved %s (%dx%d)%s\n", file.getFullPathName().toRawUTF8(), w, h, ok ? "" : " [may be blank]");

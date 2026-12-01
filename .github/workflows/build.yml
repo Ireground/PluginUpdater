@@ -3,6 +3,7 @@ name: Build installer
 on:
   push:
     branches: [ main ]
+    paths-ignore: [ 'catalog/**', 'PLUGINS.md', 'tools/**', '.github/workflows/catalog.yml', 'README.md' ]
   workflow_dispatch:
 
 permissions:

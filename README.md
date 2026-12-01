@@ -21,6 +21,10 @@ Go to **Releases** → download `PluginUpdater-Setup-x.y.z.exe` → run it. No a
 - **Check for updates when Windows starts**: checks quietly ~20 s after startup and only shows a tray
   notification if something's new.
 
+## Plugin list
+
+[PLUGINS.md](PLUGINS.md) lists every plugin with a screenshot. It updates itself every 6 hours when a plugin is new or has a new build.
+
 ## Notes
 
 - Your data is in `%LOCALAPPDATA%\PluginUpdater` (settings, the last backup of each plugin/app, cache).
