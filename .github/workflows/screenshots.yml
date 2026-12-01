@@ -1,0 +1,66 @@
+name: Plugin screenshots
+
+# Loads every published Ireground VST3 like a DAW would, opens its window and saves a PNG.
+# The pictures are posted as the "screenshots" pre-release (not picked up by PluginUpdater).
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths: [ 'tools/PluginShot/**', '.github/workflows/screenshots.yml' ]
+
+permissions:
+  contents: write
+
+jobs:
+  shots:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build PluginShot
+        run: |
+          cmake -S tools/PluginShot -B shotbuild -A x64
+          cmake --build shotbuild --config Release --parallel
+
+      - name: Download every plugin
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          New-Item -ItemType Directory -Force -Path zips, plugins | Out-Null
+          $repos = gh repo list Ireground --limit 200 --json name -q '.[].name'
+          foreach ($r in $repos) {
+            gh release download latest -R "Ireground/$r" -p '*-VST3.zip' -D zips --clobber 2>&1 | Out-Null
+          }
+          $global:LASTEXITCODE = 0
+          Get-ChildItem zips -Filter *.zip | ForEach-Object { Expand-Archive $_.FullName -DestinationPath plugins -Force }
+          Get-ChildItem plugins -Directory | Select-Object -ExpandProperty Name
+
+      - name: Take screenshots
+        shell: pwsh
+        run: |
+          $exe = Get-ChildItem shotbuild -Recurse -Filter PluginShot.exe | Select-Object -First 1
+          New-Item -ItemType Directory -Force -Path shots | Out-Null
+          foreach ($p in Get-ChildItem plugins -Directory -Filter *.vst3) {
+            Write-Host "=== $($p.Name)"
+            $proc = Start-Process -FilePath $exe.FullName -ArgumentList @("shots", "`"$($p.FullName)`"") -NoNewWindow -PassThru
+            if (-not $proc.WaitForExit(90000)) { Write-Host "timed out"; $proc.Kill() }
+          }
+          Get-ChildItem shots
+          $global:LASTEXITCODE = 0
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plugin-screenshots
+          path: shots
+
+      - name: Publish screenshots pre-release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          Compress-Archive -Path shots\* -DestinationPath plugin-screenshots.zip -Force
+          try { gh release delete screenshots --yes --cleanup-tag 2>&1 | Out-Null } catch { }
+          $global:LASTEXITCODE = 0
+          $files = @(Get-ChildItem shots -Filter *.png | ForEach-Object { $_.FullName })
+          gh release create screenshots plugin-screenshots.zip @files --prerelease --title "Plugin screenshots" --notes "Made automatically by the Plugin screenshots workflow." --target ${{ github.sha }}
