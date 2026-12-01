@@ -6,7 +6,7 @@
    "BassFixDeck"
   ],
   "kind": "Effect",
-  "desc": "A VST3 that keeps a bass line even across its whole range. It tracks the pitch of each bass note and",
+  "desc": "A VST3 that keeps a bass line even across its whole range. It tracks the pitch of each bass note and cuts the boom on low notes, restores body on high notes.",
   "release_id": 464088606,
   "updated": "2026-11-30T23:51:54Z",
   "first_seen": "2026-11-30T23:51:54Z",

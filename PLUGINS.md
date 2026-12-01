@@ -56,7 +56,7 @@ A simple VST3 slice sampler, modeled on Ableton's Simpler.
 
 ### BassFixDeck
 
-A VST3 that keeps a bass line even across its whole range. It tracks the pitch of each bass note and
+A VST3 that keeps a bass line even across its whole range. It tracks the pitch of each bass note and cuts the boom on low notes, restores body on high notes.
 
 <img src="catalog/shots/BassFixDeck.png" alt="BassFixDeck" width="640">
 

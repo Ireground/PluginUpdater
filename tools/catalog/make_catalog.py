@@ -42,13 +42,21 @@ def slug(name):
 
 
 def first_paragraph(md):
-    for p in re.split(r"\n\s*\n", md or ""):
+    parts = re.split(r"\n\s*\n", md or "")
+    for idx, p in enumerate(parts):
         p = p.strip()
         if not p or p[0] in "#![`|-*><":
             continue
+        if p.endswith(":") and idx + 1 < len(parts):
+            # "It does this:" followed by a bullet list -> fold the bullets in
+            bullets = [re.sub(r"^[-*]\s+", "", l.strip()) for l in parts[idx + 1].splitlines() if re.match(r"^\s*[-*]\s+", l)]
+            if bullets:
+                heads = [b.split(":")[0].rstrip(".;") for b in bullets[:3]]
+                p = p[:-1] + " " + ", ".join(heads) + "."
         p = re.sub(r"\s*\n\s*", " ", p)
         p = re.sub(r"\*\*(.+?)\*\*", r"\1", p)
         p = re.sub(r"`(.+?)`", r"\1", p)
+        p = re.sub(r"(?<!\w)\*(\S.*?)\*(?!\w)", r"\1", p)
         p = re.sub(r"\[(.+?)\]\(.+?\)", r"\1", p)
         return p.rstrip(":")
     return ""
