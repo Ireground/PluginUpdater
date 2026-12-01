@@ -55,6 +55,12 @@ public class AppState
     public List<string> Skipped { get; set; } = new();
     public Dictionary<string, InstallRecord> Installed { get; set; } = new(StringComparer.OrdinalIgnoreCase);
     public int WindowWidth { get; set; }
+
+    // "Other plugins" tab
+    public int Tab { get; set; }                                  // 0 = my plugins & apps, 1 = other plugins
+    public bool ShowHiddenOther { get; set; }
+    public List<string> CheckHereVendors { get; set; } = new();   // updater apps the user wants checked here anyway
+    public Dictionary<string, OtherRecord> Other { get; set; } = new(StringComparer.OrdinalIgnoreCase);
     public int WindowHeight { get; set; }
 
     public bool IsSkipped(string repo) => Skipped.Any(s => s.Equals(repo, StringComparison.OrdinalIgnoreCase));
@@ -75,6 +81,8 @@ public class AppState
                 {
                     s.Installed = new Dictionary<string, InstallRecord>(s.Installed ?? new(), StringComparer.OrdinalIgnoreCase);
                     s.Skipped ??= new();
+                    s.CheckHereVendors ??= new();
+                    s.Other = new Dictionary<string, OtherRecord>(s.Other ?? new(), StringComparer.OrdinalIgnoreCase);
                     return s;
                 }
             }

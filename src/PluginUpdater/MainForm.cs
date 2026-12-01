@@ -25,6 +25,10 @@ public class MainForm : Form
     readonly FlatButton btnFolder = new("VST3 folder…");
     readonly FlatButton btnBackups = new("Backups");
     readonly Label folderLabel = new();
+    readonly TabButton tabMine = new("My plugins & apps");
+    readonly TabButton tabOther = new("Other plugins");
+    readonly OtherView otherView;
+    bool otherScanned;
 
     public MainForm(AppState state)
     {
@@ -57,7 +61,7 @@ public class MainForm : Form
         status.AutoEllipsis = true;
         status.Location = new Point(Theme.S(20), Theme.S(46));
         status.Size = new Size(Theme.S(560), Theme.S(22));
-        header.Controls.AddRange(new Control[] { title, status, btnCheck, btnAll });
+        header.Controls.AddRange(new Control[] { title, status, btnCheck, btnAll, tabMine, tabOther });
         header.Resize += (_, _) => LayoutHeader();
 
         // DAW warning banner
@@ -91,12 +95,16 @@ public class MainForm : Form
         footer.Controls.AddRange(new Control[] { chkStartup, chkSkipped, folderLabel, btnFolder, btnBackups });
         footer.Resize += (_, _) => LayoutFooter();
 
+        otherView = new OtherView(st, IsMine) { Dock = DockStyle.Fill, Visible = false };
+        Controls.Add(otherView);
         Controls.Add(list);
         Controls.Add(footer);
         Controls.Add(banner);
         Controls.Add(header);
 
         btnCheck.Click += async (_, _) => await CheckNow();
+        tabMine.Click += (_, _) => ShowTab(0);
+        tabOther.Click += (_, _) => ShowTab(1);
         btnAll.Click += async (_, _) => await UpdateAll();
         chkStartup.CheckedChanged += (_, _) => { st.StartWithWindows = chkStartup.Checked; Startup.Apply(st.StartWithWindows); st.Save(); };
         chkSkipped.CheckedChanged += (_, _) => { st.ShowSkipped = chkSkipped.Checked; st.Save(); BuildList(); };
@@ -109,7 +117,7 @@ public class MainForm : Form
         };
 
         UpdateFolderLabel();
-        Shown += async (_, _) => { LayoutHeader(); LayoutFooter(); await CheckNow(); };
+        Shown += async (_, _) => { LayoutHeader(); LayoutFooter(); ShowTab(st.Tab == 1 ? 1 : 0); await CheckNow(); };
         Activated += (_, _) => UpdateDawBanner();
         ResizeEnd += (_, _) => { if (WindowState == FormWindowState.Normal) { st.WindowWidth = Width; st.WindowHeight = Height; st.Save(); } };
     }
@@ -131,6 +139,8 @@ public class MainForm : Form
         int y = (header.Height - btnAll.Height) / 2;
         btnAll.Location = new Point(header.Width - pad - btnAll.Width, y);
         btnCheck.Location = new Point(btnAll.Left - Theme.S(10) - btnCheck.Width, y);
+        tabMine.Location = new Point(title.Right + Theme.S(26), title.Top + (title.Height - tabMine.Height) / 2 + Theme.S(2));
+        tabOther.Location = new Point(tabMine.Right + Theme.S(4), tabMine.Top);
         status.Width = Math.Max(Theme.S(200), btnCheck.Left - status.Left - Theme.S(16));
     }
 
@@ -388,6 +398,29 @@ public class MainForm : Form
         foreach (var it in items) Catalog.Detect(it, st);
         BuildList();
         SummaryStatus();
+        if (otherScanned) _ = otherView.Scan();
+    }
+
+    // ───────────────────────── tabs ─────────────────────────
+
+    void ShowTab(int t)
+    {
+        st.Tab = t; st.Save();
+        bool mine = t == 0;
+        tabMine.Selected = mine; tabOther.Selected = !mine;
+        list.Visible = mine; otherView.Visible = !mine;
+        btnCheck.Visible = btnAll.Visible = status.Visible = mine;
+        chkSkipped.Visible = mine;
+        if (!mine && !otherScanned) { otherScanned = true; _ = otherView.Scan(); }
+    }
+
+    /// <summary>True for Ireground plugins: those stay on the first tab.</summary>
+    bool IsMine(string name, string vendor)
+    {
+        if (vendor.Contains("Ireground", StringComparison.OrdinalIgnoreCase)) return true;
+        bool Same(string bundle) => Path.GetFileNameWithoutExtension(bundle).Equals(name, StringComparison.OrdinalIgnoreCase);
+        if (items.Any(i => i.Kind == ItemKind.Plugin && i.Bundles.Any(Same))) return true;
+        return st.Installed.Values.Any(r => r.Bundles.Any(Same));
     }
 
     /// <summary>Called by the tray/second instance to bring the window up.</summary>
@@ -434,5 +467,40 @@ public static class Startup
             else k.DeleteValue("PluginUpdater", false);
         }
         catch { }
+    }
+}
+
+/// <summary>Header tab ("My plugins & apps" / "Other plugins").</summary>
+public class TabButton : Control
+{
+    bool selected, hover;
+    public bool Selected { get => selected; set { selected = value; Invalidate(); } }
+
+    public TabButton(string text)
+    {
+        Text = text;
+        SetStyle(ControlStyles.AllPaintingInWmPaint | ControlStyles.OptimizedDoubleBuffer | ControlStyles.UserPaint |
+                 ControlStyles.SupportsTransparentBackColor | ControlStyles.ResizeRedraw, true);
+        BackColor = Color.Transparent;
+        Font = Theme.UI(10f, FontStyle.Bold);
+        Cursor = Cursors.Hand;
+        Height = Theme.S(30);
+        Width = TextRenderer.MeasureText(text, Font).Width + Theme.S(24);
+    }
+
+    protected override void OnMouseEnter(EventArgs e) { hover = true; Invalidate(); base.OnMouseEnter(e); }
+    protected override void OnMouseLeave(EventArgs e) { hover = false; Invalidate(); base.OnMouseLeave(e); }
+
+    protected override void OnPaint(PaintEventArgs e)
+    {
+        var g = e.Graphics;
+        g.SmoothingMode = SmoothingMode.AntiAlias;
+        var r = new RectangleF(0.5f, 0.5f, Width - 1.5f, Height - 1.5f);
+        if (selected) Theme.Fill(g, r, Theme.S(6), Theme.Mix(Theme.Blue, Theme.BgTop, .78f));
+        else if (hover) Theme.Fill(g, r, Theme.S(6), Theme.Mix(Theme.Faint, Theme.BgTop, .5f));
+        Theme.TextIn(g, Text, Font, selected ? Theme.Blue : hover ? Theme.Text : Theme.Dim, r, ContentAlignment.MiddleCenter);
+        if (selected)
+            using (var b = new SolidBrush(Theme.Blue))
+                g.FillRectangle(b, Theme.S(12), Height - Theme.S(3), Width - Theme.S(24), Theme.S(2));
     }
 }
