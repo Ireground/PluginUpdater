@@ -54,7 +54,7 @@ public static class Theme
 
     public static void TextIn(Graphics g, string s, Font f, Color c, RectangleF r, ContentAlignment a = ContentAlignment.MiddleLeft)
     {
-        var flags = TextFormatFlags.NoPrefix | TextFormatFlags.EndEllipsis | TextFormatFlags.SingleLine;
+        var flags = TextFormatFlags.NoPrefix | TextFormatFlags.EndEllipsis | TextFormatFlags.SingleLine | TextFormatFlags.PreserveGraphicsTranslateTransform;
         flags |= a switch
         {
             ContentAlignment.MiddleCenter => TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter,
