@@ -116,6 +116,29 @@
   "download": "https://github.com/Ireground/drum-pattern-generator-vst3/releases/download/latest/drum-pattern-generator-vst3-VST3.zip"
  },
  {
+  "repo": "DuckDeck",
+  "name": "DuckDeck",
+  "names": [
+   "DuckDeck"
+  ],
+  "kind": "Effect",
+  "desc": "Sidechain-style volume ducking with a shape you move by dragging, in the spirit of Kickstart 2. It changes only the volume: when it isn't ducking, the sound passes through bit-for-bit untouched.",
+  "release_id": 471630270,
+  "updated": "2026-12-06T23:33:17Z",
+  "first_seen": "2026-12-06T23:33:17Z",
+  "changes": [
+   {
+    "date": "2026-12-06T18:29:28-05:00",
+    "text": "DuckDeck 1.0: draggable/stretchable zone, 16 shapes + 4 drawable, Sync/MIDI/Audio triggers, band, listen"
+   }
+  ],
+  "shots": [
+   "DuckDeck.png"
+  ],
+  "url": "https://github.com/Ireground/DuckDeck",
+  "download": "https://github.com/Ireground/DuckDeck/releases/download/latest/DuckDeck-VST3.zip"
+ },
+ {
   "repo": "EchoGrid",
   "name": "EchoGrid",
   "names": [

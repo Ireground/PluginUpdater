@@ -1,6 +1,6 @@
 # My plugins
 
-All 24 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
+All 25 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
 
 ## Instruments (6)
 
@@ -52,7 +52,7 @@ A simple VST3 slice sampler, modeled on Ableton's Simpler.
 
 [Repo](https://github.com/Ireground/SliceDeck) · [Download](https://github.com/Ireground/SliceDeck/releases/download/latest/SliceDeck-VST3.zip) · last build 2026-11-30
 
-## Effects (15)
+## Effects (16)
 
 ### BassFixDeck
 
@@ -61,6 +61,14 @@ A VST3 that keeps a bass line even across its whole range. It tracks the pitch o
 <img src="catalog/shots/BassFixDeck.png" alt="BassFixDeck" width="640">
 
 [Repo](https://github.com/Ireground/BassFixDeck) · [Download](https://github.com/Ireground/BassFixDeck/releases/download/latest/BassFixDeck-VST3.zip) · last build 2026-11-30
+
+### DuckDeck
+
+Sidechain-style volume ducking with a shape you move by dragging, in the spirit of Kickstart 2. It changes only the volume: when it isn't ducking, the sound passes through bit-for-bit untouched.
+
+<img src="catalog/shots/DuckDeck.png" alt="DuckDeck" width="640">
+
+[Repo](https://github.com/Ireground/DuckDeck) · [Download](https://github.com/Ireground/DuckDeck/releases/download/latest/DuckDeck-VST3.zip) · last build 2026-12-06
 
 ### EchoGrid
 
