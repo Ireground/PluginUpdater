@@ -1,6 +1,6 @@
 # My plugins
 
-All 26 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
+All 27 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
 
 ## Instruments (6)
 
@@ -192,7 +192,7 @@ Makes wide synths mono-safe while keeping as much width as possible.
 
 [Repo](https://github.com/Ireground/WideDeck) · [Download](https://github.com/Ireground/WideDeck/releases/download/latest/WideDeck-VST3.zip) · last build 2026-11-30
 
-## MIDI tools (3)
+## MIDI tools (4)
 
 ### ChordDeck
 
@@ -209,6 +209,14 @@ An 8-lane MIDI drum sequencer with style-based randomization (House, Techno, Bre
 <img src="catalog/shots/Drum-Pattern-Generator.png" alt="Drum Pattern Generator" width="640">
 
 [Repo](https://github.com/Ireground/drum-pattern-generator-vst3) · [Download](https://github.com/Ireground/drum-pattern-generator-vst3/releases/download/latest/drum-pattern-generator-vst3-VST3.zip) · last build 2026-11-30
+
+### MacroRack
+
+Bitwig-style macros for REAPER, as a VST3. Put it first on a track, assign any knob of any plug-in on that track to one of 4 macros, and give each macro its own modulator.
+
+<img src="catalog/shots/MacroRack.png" alt="MacroRack" width="640">
+
+[Repo](https://github.com/Ireground/MacroRack) · [Download](https://github.com/Ireground/MacroRack/releases/download/latest/MacroRack-VST3.zip) · last build 2026-12-07
 
 ### Melody Generator
 
