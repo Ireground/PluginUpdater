@@ -541,10 +541,14 @@
   ],
   "kind": "Effect",
   "desc": "A very simple vinyl scratch plugin. Put it on an audio track, play the track, and scratch it with the mouse on one big horizontal strip. Record the output to another track (or record the movement as automation).",
-  "release_id": 471682860,
-  "updated": "2026-12-07T01:03:51Z",
+  "release_id": 471687254,
+  "updated": "2026-12-07T01:11:30Z",
   "first_seen": "2026-12-07T01:03:51Z",
   "changes": [
+   {
+    "date": "2026-12-06T20:08:05-05:00",
+    "text": "Fit knob labels; start the overview play head at LIVE"
+   },
    {
     "date": "2026-12-06T19:58:21-05:00",
     "text": "ScratchDeck 1.0: simple vinyl scratch VST3"
