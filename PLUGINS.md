@@ -1,6 +1,6 @@
 # My plugins
 
-All 25 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
+All 26 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
 
 ## Instruments (6)
 
@@ -52,7 +52,7 @@ A simple VST3 slice sampler, modeled on Ableton's Simpler.
 
 [Repo](https://github.com/Ireground/SliceDeck) · [Download](https://github.com/Ireground/SliceDeck/releases/download/latest/SliceDeck-VST3.zip) · last build 2026-11-30
 
-## Effects (16)
+## Effects (17)
 
 ### BassFixDeck
 
@@ -68,7 +68,7 @@ Sidechain-style volume ducking with a shape you move by dragging, in the spirit 
 
 <img src="catalog/shots/DuckDeck.png" alt="DuckDeck" width="640">
 
-[Repo](https://github.com/Ireground/DuckDeck) · [Download](https://github.com/Ireground/DuckDeck/releases/download/latest/DuckDeck-VST3.zip) · last build 2026-12-06
+[Repo](https://github.com/Ireground/DuckDeck) · [Download](https://github.com/Ireground/DuckDeck/releases/download/latest/DuckDeck-VST3.zip) · last build 2026-12-07
 
 ### EchoGrid
 
@@ -141,6 +141,14 @@ A tiny safety plugin (VST3) for the last slot of the master bus. It protects you
 <img src="catalog/shots/SafeDeck.png" alt="SafeDeck" width="640">
 
 [Repo](https://github.com/Ireground/SafeDeck) · [Download](https://github.com/Ireground/SafeDeck/releases/download/latest/SafeDeck-VST3.zip) · last build 2026-11-30
+
+### ScratchDeck
+
+A very simple vinyl scratch plugin. Put it on an audio track, play the track, and scratch it with the mouse on one big horizontal strip. Record the output to another track (or record the movement as automation).
+
+<img src="catalog/shots/ScratchDeck.png" alt="ScratchDeck" width="640">
+
+[Repo](https://github.com/Ireground/ScratchDeck) · [Download](https://github.com/Ireground/ScratchDeck/releases/download/latest/ScratchDeck-VST3.zip) · last build 2026-12-07
 
 ### StageDeck + StageDeck Send
 

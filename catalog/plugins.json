@@ -123,10 +123,18 @@
   ],
   "kind": "Effect",
   "desc": "Sidechain-style volume ducking with a shape you move by dragging, in the spirit of Kickstart 2. It changes only the volume: when it isn't ducking, the sound passes through bit-for-bit untouched.",
-  "release_id": 471630270,
-  "updated": "2026-12-06T23:33:17Z",
+  "release_id": 471659835,
+  "updated": "2026-12-07T00:23:45Z",
   "first_seen": "2026-12-06T23:33:17Z",
   "changes": [
+   {
+    "date": "2026-12-06T19:20:36-05:00",
+    "text": "Audio trigger: detect each kick's attack so fast (1/8, 1/16) kicks with ringing tails all trigger"
+   },
+   {
+    "date": "2026-12-06T19:00:11-05:00",
+    "text": "Make SMOOTH on custom shapes clearly audible/visible per press"
+   },
    {
     "date": "2026-12-06T18:29:28-05:00",
     "text": "DuckDeck 1.0: draggable/stretchable zone, 16 shapes + 4 drawable, Sync/MIDI/Audio triggers, band, listen"
@@ -524,6 +532,29 @@
   ],
   "url": "https://github.com/Ireground/SawDeck",
   "download": "https://github.com/Ireground/SawDeck/releases/download/latest/SawDeck-VST3.zip"
+ },
+ {
+  "repo": "ScratchDeck",
+  "name": "ScratchDeck",
+  "names": [
+   "ScratchDeck"
+  ],
+  "kind": "Effect",
+  "desc": "A very simple vinyl scratch plugin. Put it on an audio track, play the track, and scratch it with the mouse on one big horizontal strip. Record the output to another track (or record the movement as automation).",
+  "release_id": 471682860,
+  "updated": "2026-12-07T01:03:51Z",
+  "first_seen": "2026-12-07T01:03:51Z",
+  "changes": [
+   {
+    "date": "2026-12-06T19:58:21-05:00",
+    "text": "ScratchDeck 1.0: simple vinyl scratch VST3"
+   }
+  ],
+  "shots": [
+   "ScratchDeck.png"
+  ],
+  "url": "https://github.com/Ireground/ScratchDeck",
+  "download": "https://github.com/Ireground/ScratchDeck/releases/download/latest/ScratchDeck-VST3.zip"
  },
  {
   "repo": "SimplySynthy",
