@@ -1,6 +1,6 @@
 # My plugins
 
-All 27 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
+All 28 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
 
 ## Instruments (6)
 
@@ -52,7 +52,7 @@ A simple VST3 slice sampler, modeled on Ableton's Simpler.
 
 [Repo](https://github.com/Ireground/SliceDeck) · [Download](https://github.com/Ireground/SliceDeck/releases/download/latest/SliceDeck-VST3.zip) · last build 2026-11-30
 
-## Effects (17)
+## Effects (18)
 
 ### BassFixDeck
 
@@ -117,6 +117,14 @@ A very simple, very clean everyday compressor. No saturation, no vintage emulati
 <img src="catalog/shots/LineComp.png" alt="LineComp" width="640">
 
 [Repo](https://github.com/Ireground/LineComp) · [Download](https://github.com/Ireground/LineComp/releases/download/latest/LineComp-VST3.zip) · last build 2026-11-30
+
+### PlugRack
+
+A plugin host you wire like Bitwig's The Grid. Load your own VST3s as boxes, then drag wires from outputs to inputs. Everything is stereo.
+
+<img src="catalog/shots/PlugRack.png" alt="PlugRack" width="640">
+
+[Repo](https://github.com/Ireground/PlugRack) · [Download](https://github.com/Ireground/PlugRack/releases/download/latest/PlugRack-VST3.zip) · last build 2026-12-11
 
 ### QuickDelay
 
