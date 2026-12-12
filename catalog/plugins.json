@@ -406,6 +406,29 @@
   "download": "https://github.com/Ireground/melody-generator-vst3/releases/download/latest/melody-generator-vst3-VST3.zip"
  },
  {
+  "repo": "PlugMacroRack",
+  "name": "PlugMacroRack",
+  "names": [
+   "PlugMacroRack"
+  ],
+  "kind": "MIDI tool",
+  "desc": "Bitwig-style macros for REAPER, per plug-in and global. A VST3 that sits on a track and controls the other plug-ins in that track's FX chain.",
+  "release_id": 479230016,
+  "updated": "2026-12-12T06:42:59Z",
+  "first_seen": "2026-12-12T06:42:59Z",
+  "changes": [
+   {
+    "date": "2026-12-12T01:39:25-05:00",
+    "text": "PlugMacroRack 1.0: per-plugin cards + global macros, stacking links, modulators"
+   }
+  ],
+  "shots": [
+   "PlugMacroRack.png"
+  ],
+  "url": "https://github.com/Ireground/PlugMacroRack",
+  "download": "https://github.com/Ireground/PlugMacroRack/releases/download/latest/PlugMacroRack-VST3.zip"
+ },
+ {
   "repo": "PlugRack",
   "name": "PlugRack",
   "names": [
