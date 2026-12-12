@@ -557,6 +557,29 @@
   "download": "https://github.com/Ireground/QuickDelay/releases/download/latest/QuickDelay-VST3.zip"
  },
  {
+  "repo": "QuickDrums",
+  "name": "QuickDrums",
+  "names": [
+   "QuickDrums"
+  ],
+  "kind": "Instrument",
+  "desc": "The simplest drum machine: load it and four samples are ready to play. No hunting for samples, no track templates.",
+  "release_id": 479341924,
+  "updated": "2026-12-12T09:34:42Z",
+  "first_seen": "2026-12-12T09:34:42Z",
+  "changes": [
+   {
+    "date": "2026-12-12T04:30:49-05:00",
+    "text": "QuickDrums 1.0: 4-pad sketch drum machine with embedded samples, per-pad gain/pan/tune/shape, kick+snare one-knob compressor, hat choke, velocity"
+   }
+  ],
+  "shots": [
+   "QuickDrums.png"
+  ],
+  "url": "https://github.com/Ireground/QuickDrums",
+  "download": "https://github.com/Ireground/QuickDrums/releases/download/latest/QuickDrums-VST3.zip"
+ },
+ {
   "repo": "QuickVox",
   "name": "QuickVox",
   "names": [

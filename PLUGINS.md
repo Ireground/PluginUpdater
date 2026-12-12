@@ -1,8 +1,8 @@
 # My plugins
 
-All 30 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
+All 31 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
 
-## Instruments (6)
+## Instruments (7)
 
 ### DreamDrums
 
@@ -27,6 +27,14 @@ An 8-voice synthetic drum machine (VST3). Every sound is synthesized in real tim
 <img src="catalog/shots/PulseForge.png" alt="PulseForge" width="640">
 
 [Repo](https://github.com/Ireground/PulseForge) · [Download](https://github.com/Ireground/PulseForge/releases/download/latest/PulseForge-VST3.zip) · last build 2026-11-30
+
+### QuickDrums
+
+The simplest drum machine: load it and four samples are ready to play. No hunting for samples, no track templates.
+
+<img src="catalog/shots/QuickDrums.png" alt="QuickDrums" width="640">
+
+[Repo](https://github.com/Ireground/QuickDrums) · [Download](https://github.com/Ireground/QuickDrums/releases/download/latest/QuickDrums-VST3.zip) · last build 2026-12-12
 
 ### SawDeck
 
