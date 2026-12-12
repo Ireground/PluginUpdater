@@ -429,6 +429,33 @@
   "download": "https://github.com/Ireground/melody-generator-vst3/releases/download/latest/melody-generator-vst3-VST3.zip"
  },
  {
+  "repo": "PlugRackModules",
+  "name": "MultiFilter + Noise + SuperOsc",
+  "names": [
+   "MultiFilter",
+   "Noise",
+   "SuperOsc"
+  ],
+  "kind": "Effect",
+  "desc": "Three simple VST3 modules for building transitions in PlugRack: - Noise: white, pink or brown noise, stereo or mono, with width - SuperOsc: saw/square supersaw with up to 16 voices, played by the track's MIDI - MultiFilter: Moog Ladder, Sallen-Key and State Variable filters",
+  "release_id": 479526658,
+  "updated": "2026-12-12T14:09:41Z",
+  "first_seen": "2026-12-12T14:09:41Z",
+  "changes": [
+   {
+    "date": "2026-12-12T09:00:38-05:00",
+    "text": "Noise, SuperOsc and MultiFilter: PlugRack modules with shared LFO (2 targets), anti-aliased oscillator, 2x filter"
+   }
+  ],
+  "shots": [
+   "MultiFilter.png",
+   "Noise.png",
+   "SuperOsc.png"
+  ],
+  "url": "https://github.com/Ireground/PlugRackModules",
+  "download": "https://github.com/Ireground/PlugRackModules/releases/download/latest/PlugRackModules-VST3.zip"
+ },
+ {
   "repo": "PlugMacroRack",
   "name": "PlugMacroRack",
   "names": [
@@ -459,10 +486,14 @@
   ],
   "kind": "Effect",
   "desc": "A plugin host you wire like Bitwig's The Grid. Load your own VST3s as boxes, then drag wires from outputs to inputs. Everything is stereo.",
-  "release_id": 479504835,
-  "updated": "2026-12-12T13:39:30Z",
+  "release_id": 479522270,
+  "updated": "2026-12-12T14:03:25Z",
   "first_seen": "2026-12-11T20:05:14Z",
   "changes": [
+   {
+    "date": "2026-12-12T09:00:40-05:00",
+    "text": "Hide JUCE's MIDI CC helper parameters from the Assign menu"
+   },
    {
     "date": "2026-12-12T08:35:21-05:00",
     "text": "8 macros + Master cascade (rise/fall delays in tempo divisions or ms, start %, reverse fall), MIDI to hosted plugins, Transition template"
@@ -478,10 +509,6 @@
    {
     "date": "2026-12-11T15:01:57-05:00",
     "text": "Fix MSVC lambda captures"
-   },
-   {
-    "date": "2026-12-11T14:57:29-05:00",
-    "text": "PlugRack: Grid-style VST3 host with wires, utility boxes, wire levels, solo/bypass, 16 macros, templates, patches"
    }
   ],
   "shots": [

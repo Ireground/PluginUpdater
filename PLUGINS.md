@@ -1,6 +1,6 @@
 # My plugins
 
-All 31 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
+All 32 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
 
 ## Instruments (7)
 
@@ -60,7 +60,7 @@ A simple VST3 slice sampler, modeled on Ableton's Simpler.
 
 [Repo](https://github.com/Ireground/SliceDeck) · [Download](https://github.com/Ireground/SliceDeck/releases/download/latest/SliceDeck-VST3.zip) · last build 2026-11-30
 
-## Effects (19)
+## Effects (20)
 
 ### AutoTame
 
@@ -133,6 +133,18 @@ A very simple, very clean everyday compressor. No saturation, no vintage emulati
 <img src="catalog/shots/LineComp.png" alt="LineComp" width="640">
 
 [Repo](https://github.com/Ireground/LineComp) · [Download](https://github.com/Ireground/LineComp/releases/download/latest/LineComp-VST3.zip) · last build 2026-11-30
+
+### MultiFilter + Noise + SuperOsc
+
+Three simple VST3 modules for building transitions in PlugRack: - Noise: white, pink or brown noise, stereo or mono, with width - SuperOsc: saw/square supersaw with up to 16 voices, played by the track's MIDI - MultiFilter: Moog Ladder, Sallen-Key and State Variable filters
+
+<img src="catalog/shots/MultiFilter.png" alt="MultiFilter + Noise + SuperOsc" width="640">
+
+<img src="catalog/shots/Noise.png" alt="MultiFilter + Noise + SuperOsc" width="640">
+
+<img src="catalog/shots/SuperOsc.png" alt="MultiFilter + Noise + SuperOsc" width="640">
+
+[Repo](https://github.com/Ireground/PlugRackModules) · [Download](https://github.com/Ireground/PlugRackModules/releases/download/latest/PlugRackModules-VST3.zip) · last build 2026-12-12
 
 ### PlugRack
 
