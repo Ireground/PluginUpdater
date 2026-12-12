@@ -1,5 +1,28 @@
 [
  {
+  "repo": "AutoTame",
+  "name": "AutoTame",
+  "names": [
+   "AutoTame"
+  ],
+  "kind": "Effect",
+  "desc": "Automatic vocal resonance tamer (VST3). It listens to a vocal, works out what needs fixing the same way Vox Check does, and then fixes it itself with clean dynamic EQ cuts. No presets to import.",
+  "release_id": 479318877,
+  "updated": "2026-12-12T08:57:15Z",
+  "first_seen": "2026-12-12T08:57:15Z",
+  "changes": [
+   {
+    "date": "2026-12-12T03:53:24-05:00",
+    "text": "AutoTame: automatic vocal resonance tamer (Vox Check analysis + clean dynamic EQ)"
+   }
+  ],
+  "shots": [
+   "AutoTame.png"
+  ],
+  "url": "https://github.com/Ireground/AutoTame",
+  "download": "https://github.com/Ireground/AutoTame/releases/download/latest/AutoTame-VST3.zip"
+ },
+ {
   "repo": "BassFixDeck",
   "name": "BassFixDeck",
   "names": [

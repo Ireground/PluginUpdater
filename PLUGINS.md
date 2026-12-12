@@ -1,6 +1,6 @@
 # My plugins
 
-All 29 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
+All 30 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
 
 ## Instruments (6)
 
@@ -52,7 +52,15 @@ A simple VST3 slice sampler, modeled on Ableton's Simpler.
 
 [Repo](https://github.com/Ireground/SliceDeck) · [Download](https://github.com/Ireground/SliceDeck/releases/download/latest/SliceDeck-VST3.zip) · last build 2026-11-30
 
-## Effects (18)
+## Effects (19)
+
+### AutoTame
+
+Automatic vocal resonance tamer (VST3). It listens to a vocal, works out what needs fixing the same way Vox Check does, and then fixes it itself with clean dynamic EQ cuts. No presets to import.
+
+<img src="catalog/shots/AutoTame.png" alt="AutoTame" width="640">
+
+[Repo](https://github.com/Ireground/AutoTame) · [Download](https://github.com/Ireground/AutoTame/releases/download/latest/AutoTame-VST3.zip) · last build 2026-12-12
 
 ### BassFixDeck
 
