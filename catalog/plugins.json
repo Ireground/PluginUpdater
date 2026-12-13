@@ -893,10 +893,14 @@
   ],
   "kind": "Effect",
   "desc": "A one-style saturation VST3: a two-stage tube preamp in the spirit of a 1950s tape machine's record/playback amplifier (the \"A\" flavour). It isn't a tape model: no tape compression, no hiss, no head bump. It's just the tube preamp: warm 2nd-harmonic richness that makes sounds pop forward, and smoother highs as you push it.",
-  "release_id": 464089801,
-  "updated": "2026-11-30T23:53:30Z",
+  "release_id": 480265992,
+  "updated": "2026-12-13T09:39:10Z",
   "first_seen": "2026-11-30T23:53:30Z",
   "changes": [
+   {
+    "date": "2026-12-13T04:35:09-05:00",
+    "text": "Anti-aliased tube stages, Off/2x/4x/8x oversampling with separate Live and Render settings, StageDeck colour scheme"
+   },
    {
     "date": "2026-11-17T19:23:02-05:00",
     "text": "Gentler drive curve; remember window size when switching plugins"
