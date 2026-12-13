@@ -42,7 +42,7 @@ A simple go-to supersaw synth (VST3), built on the Roland JP-8000 supersaw algor
 
 <img src="catalog/shots/SawDeck.png" alt="SawDeck" width="640">
 
-[Repo](https://github.com/Ireground/SawDeck) · [Download](https://github.com/Ireground/SawDeck/releases/download/latest/SawDeck-VST3.zip) · last build 2026-11-30
+[Repo](https://github.com/Ireground/SawDeck) · [Download](https://github.com/Ireground/SawDeck/releases/download/latest/SawDeck-VST3.zip) · last build 2026-12-13
 
 ### SimplySynthy
 

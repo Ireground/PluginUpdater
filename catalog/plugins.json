@@ -446,10 +446,14 @@
   ],
   "kind": "Effect",
   "desc": "Three simple VST3 modules for building transitions in PlugRack: - Noise: white, pink or brown noise, stereo or mono, with width - SuperOsc: saw/square supersaw with up to 16 voices, played by the track's MIDI - MultiFilter: Moog Ladder, Sallen-Key, State Variable, Acid (303-style) and Scream (MS-20-style) filters at 6, 12 or 24 dB",
-  "release_id": 480201058,
-  "updated": "2026-12-13T07:55:58Z",
+  "release_id": 480230244,
+  "updated": "2026-12-13T08:43:48Z",
   "first_seen": "2026-12-12T14:09:41Z",
   "changes": [
+   {
+    "date": "2026-12-13T03:38:11-05:00",
+    "text": "MultiFilter: Acid resonance calibrated against cutoff/sample-rate ratio (same behaviour at any oversampling)"
+   },
    {
     "date": "2026-12-13T02:47:32-05:00",
     "text": "MultiFilter: 8x oversampling + anti-aliased (ADAA) drive stage; aliases at 24 dB drive drop from -38 dB to below -120 dB"
@@ -704,10 +708,14 @@
   ],
   "kind": "Instrument",
   "desc": "A simple go-to supersaw synth (VST3), built on the Roland JP-8000 supersaw algorithm.",
-  "release_id": 464089769,
-  "updated": "2026-11-30T23:53:26Z",
+  "release_id": 480228861,
+  "updated": "2026-12-13T08:41:27Z",
   "first_seen": "2026-11-30T23:53:26Z",
   "changes": [
+   {
+    "date": "2026-12-13T03:38:09-05:00",
+    "text": "MultiFilter engine per voice (5 models, 6/12/24 dB, anti-aliased drive), noise oscillator, LFO with 2 targets, oversampling Off/2x/4x/8x with separate Live and Render settings; old projects keep their sound"
+   },
    {
     "date": "2026-11-18T13:43:06-05:00",
     "text": "Build VST3 only (drop standalone)"
