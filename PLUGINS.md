@@ -84,7 +84,7 @@ Automatic vocal resonance tamer (VST3). It listens to a vocal, works out what ne
 
 <img src="catalog/shots/AutoTame.png" alt="AutoTame" width="640">
 
-[Repo](https://github.com/Ireground/AutoTame) · [Download](https://github.com/Ireground/AutoTame/releases/download/latest/AutoTame-VST3.zip) · last build 2026-12-12
+[Repo](https://github.com/Ireground/AutoTame) · [Download](https://github.com/Ireground/AutoTame/releases/download/latest/AutoTame-VST3.zip) · last build 2026-12-13
 
 ### BassFixDeck
 
