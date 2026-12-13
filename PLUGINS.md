@@ -1,8 +1,8 @@
 # My plugins
 
-All 33 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
+All 34 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
 
-## Instruments (8)
+## Instruments (9)
 
 ### DreamDrums
 
@@ -67,6 +67,14 @@ A simple transition synth (VST3 instrument) for risers, downers, sweeps and wobb
 <img src="catalog/shots/SweepLab.png" alt="SweepLab" width="640">
 
 [Repo](https://github.com/Ireground/SweepLab) · [Download](https://github.com/Ireground/SweepLab/releases/download/latest/SweepLab-VST3.zip) · last build 2026-12-13
+
+### SweepLabXL
+
+The "I have a few minutes" transition synth (VST3 instrument), between SweepLab (quick) and PlugRack (rabbit hole): - Four lanes side by side: Osc 1, Osc 2, Noise 1, Noise 2, each with its own filter underneath - Mini mixer: level, on/off and a meter for every lane in one strip - Copy / paste lanes: right-click a lane title (e.g. copy Osc 1, paste into Osc 2, then change the pitch for a layered fifth) - One LFO per module, 4 macros + Master with Rise / Fall delays, Auto-run, Live/Render oversampling, just like SweepLab - 24 factory presets and it loads SweepLab presets (.sweeplab) into lanes 1
+
+<img src="catalog/shots/SweepLabXL.png" alt="SweepLabXL" width="640">
+
+[Repo](https://github.com/Ireground/SweepLabXL) · [Download](https://github.com/Ireground/SweepLabXL/releases/download/latest/SweepLabXL-VST3.zip) · last build 2026-12-13
 
 ## Effects (20)
 
