@@ -58,7 +58,7 @@ A simple VST3 slice sampler, modeled on Ableton's Simpler.
 
 <img src="catalog/shots/SliceDeck.png" alt="SliceDeck" width="640">
 
-[Repo](https://github.com/Ireground/SliceDeck) · [Download](https://github.com/Ireground/SliceDeck/releases/download/latest/SliceDeck-VST3.zip) · last build 2026-11-30
+[Repo](https://github.com/Ireground/SliceDeck) · [Download](https://github.com/Ireground/SliceDeck/releases/download/latest/SliceDeck-VST3.zip) · last build 2026-12-13
 
 ### SweepLab
 

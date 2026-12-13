@@ -821,10 +821,14 @@
   ],
   "kind": "Instrument",
   "desc": "A simple VST3 slice sampler, modeled on Ableton's Simpler.",
-  "release_id": 464089037,
-  "updated": "2026-11-30T23:52:33Z",
+  "release_id": 480446234,
+  "updated": "2026-12-13T13:30:32Z",
   "first_seen": "2026-11-30T23:52:33Z",
   "changes": [
+   {
+    "date": "2026-12-13T08:26:29-05:00",
+    "text": "StageDeck dark blue colour scheme + round slider handles"
+   },
    {
     "date": "2026-11-17T12:34:55-05:00",
     "text": "Build: download only the .vst3 (skip .lib/.exp leftovers)"
@@ -840,10 +844,6 @@
    {
     "date": "2026-11-13T18:28:46-05:00",
     "text": "SliceDeck 0.2: Stretch engine, speed, character, freeze, slice loop, velocity/select triggering"
-   },
-   {
-    "date": "2026-11-13T17:54:31-05:00",
-    "text": "SliceDeck: simple slice sampler VST3"
    }
   ],
   "shots": [
