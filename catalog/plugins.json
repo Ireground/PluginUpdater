@@ -971,10 +971,14 @@
   ],
   "kind": "Effect",
   "desc": "Synth resonance and fizz tamer (VST3), the synth version of AutoTame. It tames supersaw fizz, harshness, whistling resonances and filter-sweep peaks with clean dynamic EQ: learned fixed corrections plus FOLLOW, which chases resonances as they move.",
-  "release_id": 480568879,
-  "updated": "2026-12-13T16:00:23Z",
+  "release_id": 480576063,
+  "updated": "2026-12-13T16:09:11Z",
   "first_seen": "2026-12-13T16:00:23Z",
   "changes": [
+   {
+    "date": "2026-12-13T11:05:18-05:00",
+    "text": "Roomier FOLLOW section"
+   },
    {
     "date": "2026-12-13T10:57:37-05:00",
     "text": "SynthTame 1.0: synth resonance and fizz tamer (learned corrections, FOLLOW, mid/side, MIDI-aware note rings, whole song)"
