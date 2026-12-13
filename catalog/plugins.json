@@ -446,10 +446,18 @@
   ],
   "kind": "Effect",
   "desc": "Three simple VST3 modules for building transitions in PlugRack: - Noise: white, pink or brown noise, stereo or mono, with width - SuperOsc: saw/square supersaw with up to 16 voices, played by the track's MIDI - MultiFilter: Moog Ladder, Sallen-Key, State Variable, Acid (303-style) and Scream (MS-20-style) filters at 6, 12 or 24 dB",
-  "release_id": 480162899,
-  "updated": "2026-12-13T06:49:08Z",
+  "release_id": 480201058,
+  "updated": "2026-12-13T07:55:58Z",
   "first_seen": "2026-12-12T14:09:41Z",
   "changes": [
+   {
+    "date": "2026-12-13T02:47:32-05:00",
+    "text": "MultiFilter: 8x oversampling + anti-aliased (ADAA) drive stage; aliases at 24 dB drive drop from -38 dB to below -120 dB"
+   },
+   {
+    "date": "2026-12-13T02:39:49-05:00",
+    "text": "MultiFilter: safety ceiling is now perfectly linear below 0 dBFS (no added distortion at normal levels)"
+   },
    {
     "date": "2026-12-13T01:42:39-05:00",
     "text": "MultiFilter: Acid (diode ladder, 303-style) and Scream (MS-20-style, self-oscillating) types, 6/12/24 dB slopes for every type, 4x oversampling"
