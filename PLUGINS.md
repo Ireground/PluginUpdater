@@ -1,6 +1,6 @@
 # My plugins
 
-All 34 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
+All 35 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
 
 ## Instruments (9)
 
@@ -76,7 +76,7 @@ The "I have a few minutes" transition synth (VST3 instrument), between SweepLab 
 
 [Repo](https://github.com/Ireground/SweepLabXL) · [Download](https://github.com/Ireground/SweepLabXL/releases/download/latest/SweepLabXL-VST3.zip) · last build 2026-12-13
 
-## Effects (20)
+## Effects (21)
 
 ### AutoTame
 
@@ -211,6 +211,14 @@ Place a sound in a 3D room by dragging its icon. StageDeck sets the panning, EQ,
 <img src="catalog/shots/StageDeck-Send.png" alt="StageDeck + StageDeck Send" width="640">
 
 [Repo](https://github.com/Ireground/StageDeck) · [Download](https://github.com/Ireground/StageDeck/releases/download/latest/StageDeck-VST3.zip) · last build 2026-11-30
+
+### SynthTame
+
+Synth resonance and fizz tamer (VST3), the synth version of AutoTame. It tames supersaw fizz, harshness, whistling resonances and filter-sweep peaks with clean dynamic EQ: learned fixed corrections plus FOLLOW, which chases resonances as they move.
+
+<img src="catalog/shots/SynthTame.png" alt="SynthTame" width="640">
+
+[Repo](https://github.com/Ireground/SynthTame) · [Download](https://github.com/Ireground/SynthTame/releases/download/latest/SynthTame-VST3.zip) · last build 2026-12-13
 
 ### TubeLift
 

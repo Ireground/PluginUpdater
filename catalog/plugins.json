@@ -964,6 +964,29 @@
   "download": "https://github.com/Ireground/SweepLabXL/releases/download/latest/SweepLabXL-VST3.zip"
  },
  {
+  "repo": "SynthTame",
+  "name": "SynthTame",
+  "names": [
+   "SynthTame"
+  ],
+  "kind": "Effect",
+  "desc": "Synth resonance and fizz tamer (VST3), the synth version of AutoTame. It tames supersaw fizz, harshness, whistling resonances and filter-sweep peaks with clean dynamic EQ: learned fixed corrections plus FOLLOW, which chases resonances as they move.",
+  "release_id": 480568879,
+  "updated": "2026-12-13T16:00:23Z",
+  "first_seen": "2026-12-13T16:00:23Z",
+  "changes": [
+   {
+    "date": "2026-12-13T10:57:37-05:00",
+    "text": "SynthTame 1.0: synth resonance and fizz tamer (learned corrections, FOLLOW, mid/side, MIDI-aware note rings, whole song)"
+   }
+  ],
+  "shots": [
+   "SynthTame.png"
+  ],
+  "url": "https://github.com/Ireground/SynthTame",
+  "download": "https://github.com/Ireground/SynthTame/releases/download/latest/SynthTame-VST3.zip"
+ },
+ {
   "repo": "TubeLift",
   "name": "TubeLift",
   "names": [
