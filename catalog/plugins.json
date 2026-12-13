@@ -662,10 +662,14 @@
   ],
   "kind": "Effect",
   "desc": "A simple vocoder VST3. Put it on a vocal track and you're done: no sidechain routing. The track's own audio is the modulator; QuickVox makes its own synth carrier.",
-  "release_id": 464089563,
-  "updated": "2026-11-30T23:53:07Z",
+  "release_id": 480461948,
+  "updated": "2026-12-13T13:50:34Z",
   "first_seen": "2026-11-30T23:53:07Z",
   "changes": [
+   {
+    "date": "2026-12-13T08:47:26-05:00",
+    "text": "StageDeck dark blue colour scheme + round slider handles"
+   },
    {
     "date": "2026-11-17T19:28:49-05:00",
     "text": "Remember window size when switching between plugins"

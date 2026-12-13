@@ -184,7 +184,7 @@ A simple vocoder VST3. Put it on a vocal track and you're done: no sidechain rou
 
 <img src="catalog/shots/QuickVox.png" alt="QuickVox" width="640">
 
-[Repo](https://github.com/Ireground/QuickVox) · [Download](https://github.com/Ireground/QuickVox/releases/download/latest/QuickVox-VST3.zip) · last build 2026-11-30
+[Repo](https://github.com/Ireground/QuickVox) · [Download](https://github.com/Ireground/QuickVox/releases/download/latest/QuickVox-VST3.zip) · last build 2026-12-13
 
 ### SafeDeck
 
