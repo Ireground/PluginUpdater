@@ -136,7 +136,7 @@ A very simple, very clean everyday compressor. No saturation, no vintage emulati
 
 ### MultiFilter + Noise + SuperOsc
 
-Three simple VST3 modules for building transitions in PlugRack: - Noise: white, pink or brown noise, stereo or mono, with width - SuperOsc: saw/square supersaw with up to 16 voices, played by the track's MIDI - MultiFilter: Moog Ladder, Sallen-Key and State Variable filters
+Three simple VST3 modules for building transitions in PlugRack: - Noise: white, pink or brown noise, stereo or mono, with width - SuperOsc: saw/square supersaw with up to 16 voices, played by the track's MIDI - MultiFilter: Moog Ladder, Sallen-Key, State Variable, Acid (303-style) and Scream (MS-20-style) filters at 6, 12 or 24 dB
 
 <img src="catalog/shots/MultiFilter.png" alt="MultiFilter + Noise + SuperOsc" width="640">
 
@@ -144,7 +144,7 @@ Three simple VST3 modules for building transitions in PlugRack: - Noise: white, 
 
 <img src="catalog/shots/SuperOsc.png" alt="MultiFilter + Noise + SuperOsc" width="640">
 
-[Repo](https://github.com/Ireground/PlugRackModules) · [Download](https://github.com/Ireground/PlugRackModules/releases/download/latest/PlugRackModules-VST3.zip) · last build 2026-12-12
+[Repo](https://github.com/Ireground/PlugRackModules) · [Download](https://github.com/Ireground/PlugRackModules/releases/download/latest/PlugRackModules-VST3.zip) · last build 2026-12-13
 
 ### PlugRack
 
