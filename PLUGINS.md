@@ -1,8 +1,8 @@
 # My plugins
 
-All 32 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
+All 33 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
 
-## Instruments (7)
+## Instruments (8)
 
 ### DreamDrums
 
@@ -59,6 +59,14 @@ A simple VST3 slice sampler, modeled on Ableton's Simpler.
 <img src="catalog/shots/SliceDeck.png" alt="SliceDeck" width="640">
 
 [Repo](https://github.com/Ireground/SliceDeck) · [Download](https://github.com/Ireground/SliceDeck/releases/download/latest/SliceDeck-VST3.zip) · last build 2026-11-30
+
+### SweepLab
+
+A simple transition synth (VST3 instrument) for risers, downers, sweeps and wobbles. It's the small version of a PlugRack transition setup in one plugin Osc lane, Noise lane, Filters.
+
+<img src="catalog/shots/SweepLab.png" alt="SweepLab" width="640">
+
+[Repo](https://github.com/Ireground/SweepLab) · [Download](https://github.com/Ireground/SweepLab/releases/download/latest/SweepLab-VST3.zip) · last build 2026-12-13
 
 ## Effects (20)
 

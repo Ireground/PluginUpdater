@@ -886,6 +886,29 @@
   "download": "https://github.com/Ireground/StageDeck/releases/download/latest/StageDeck-VST3.zip"
  },
  {
+  "repo": "SweepLab",
+  "name": "SweepLab",
+  "names": [
+   "SweepLab"
+  ],
+  "kind": "Instrument",
+  "desc": "A simple transition synth (VST3 instrument) for risers, downers, sweeps and wobbles. It's the small version of a PlugRack transition setup in one plugin Osc lane, Noise lane, Filters.",
+  "release_id": 480331226,
+  "updated": "2026-12-13T11:14:31Z",
+  "first_seen": "2026-12-13T11:14:31Z",
+  "changes": [
+   {
+    "date": "2026-12-13T06:11:09-05:00",
+    "text": "SweepLab 1.0: simple transition synth (osc + noise lanes, filters, LFOs, 4 macros following a Master, auto-run, live/render oversampling)"
+   }
+  ],
+  "shots": [
+   "SweepLab.png"
+  ],
+  "url": "https://github.com/Ireground/SweepLab",
+  "download": "https://github.com/Ireground/SweepLab/releases/download/latest/SweepLab-VST3.zip"
+ },
+ {
   "repo": "TubeLift",
   "name": "TubeLift",
   "names": [
