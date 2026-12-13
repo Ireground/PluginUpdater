@@ -18,7 +18,7 @@ A hi-hat pattern sampler (VST3) for REAPER. Load a short sample, generate or dra
 
 <img src="catalog/shots/HatsOff.png" alt="HatsOff" width="640">
 
-[Repo](https://github.com/Ireground/HatsOff) · [Download](https://github.com/Ireground/HatsOff/releases/download/latest/HatsOff-VST3.zip) · last build 2026-11-30
+[Repo](https://github.com/Ireground/HatsOff) · [Download](https://github.com/Ireground/HatsOff/releases/download/latest/HatsOff-VST3.zip) · last build 2026-12-13
 
 ### PulseForge
 

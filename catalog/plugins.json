@@ -336,10 +336,14 @@
   ],
   "kind": "Instrument",
   "desc": "A hi-hat pattern sampler (VST3) for REAPER. Load a short sample, generate or draw a pattern, and drag the result into REAPER as a MIDI clip.",
-  "release_id": 464089611,
-  "updated": "2026-11-30T23:53:11Z",
+  "release_id": 480474139,
+  "updated": "2026-12-13T14:03:28Z",
   "first_seen": "2026-11-30T23:53:11Z",
   "changes": [
+   {
+    "date": "2026-12-13T08:59:32-05:00",
+    "text": "StageDeck dark blue colour scheme + round slider handles"
+   },
    {
     "date": "2026-11-17T12:34:57-05:00",
     "text": "Build: download only the .vst3 (skip .lib/.exp leftovers)"
