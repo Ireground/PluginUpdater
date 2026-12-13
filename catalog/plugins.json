@@ -920,10 +920,14 @@
   ],
   "kind": "Instrument",
   "desc": "The \"I have a few minutes\" transition synth (VST3 instrument), between SweepLab (quick) and PlugRack (rabbit hole): - Four lanes side by side: Osc 1, Osc 2, Noise 1, Noise 2, each with its own filter underneath - Mini mixer: level, on/off and a meter for every lane in one strip - Copy / paste lanes: right-click a lane title (e.g. copy Osc 1, paste into Osc 2, then change the pitch for a layered fifth) - One LFO per module, 4 macros + Master with Rise / Fall delays, Auto-run, Live/Render oversampling, just like SweepLab - 24 factory presets and it loads SweepLab presets (.sweeplab) into lanes 1",
-  "release_id": 480379958,
-  "updated": "2026-12-13T12:22:40Z",
+  "release_id": 480386207,
+  "updated": "2026-12-13T12:31:28Z",
   "first_seen": "2026-12-13T12:22:40Z",
   "changes": [
+   {
+    "date": "2026-12-13T07:27:25-05:00",
+    "text": "Wider filter mode box (Band-pass fits), XL spacing"
+   },
    {
     "date": "2026-12-13T07:19:25-05:00",
     "text": "SweepLabXL 1.0: 2 osc + 2 noise transition synth, four lanes with filters, mini mixer, copy/paste lanes, 24 presets, loads SweepLab presets"
