@@ -588,10 +588,14 @@
   ],
   "kind": "Effect",
   "desc": "A simple 8-tap delay (VST3) for REAPER, modelled on ReaDelay but without the clunkiness.",
-  "release_id": 464088904,
-  "updated": "2026-11-30T23:52:18Z",
+  "release_id": 480407481,
+  "updated": "2026-12-13T12:58:01Z",
   "first_seen": "2026-11-30T23:52:18Z",
   "changes": [
+   {
+    "date": "2026-12-13T07:55:14-05:00",
+    "text": "StageDeck dark blue colour scheme + round slider handles"
+   },
    {
     "date": "2026-11-17T19:28:52-05:00",
     "text": "Remember window size when switching between plugins"

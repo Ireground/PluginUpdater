@@ -176,7 +176,7 @@ A simple 8-tap delay (VST3) for REAPER, modelled on ReaDelay but without the clu
 
 <img src="catalog/shots/QuickDelay.png" alt="QuickDelay" width="640">
 
-[Repo](https://github.com/Ireground/QuickDelay) · [Download](https://github.com/Ireground/QuickDelay/releases/download/latest/QuickDelay-VST3.zip) · last build 2026-11-30
+[Repo](https://github.com/Ireground/QuickDelay) · [Download](https://github.com/Ireground/QuickDelay/releases/download/latest/QuickDelay-VST3.zip) · last build 2026-12-13
 
 ### QuickVox
 
