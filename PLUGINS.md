@@ -148,7 +148,7 @@ A very simple, very clean everyday compressor. No saturation, no vintage emulati
 
 <img src="catalog/shots/LineComp.png" alt="LineComp" width="640">
 
-[Repo](https://github.com/Ireground/LineComp) · [Download](https://github.com/Ireground/LineComp/releases/download/latest/LineComp-VST3.zip) · last build 2026-11-30
+[Repo](https://github.com/Ireground/LineComp) · [Download](https://github.com/Ireground/LineComp/releases/download/latest/LineComp-VST3.zip) · last build 2026-12-13
 
 ### MultiFilter + Noise + SuperOsc
 

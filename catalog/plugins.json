@@ -363,10 +363,14 @@
   ],
   "kind": "Effect",
   "desc": "A very simple, very clean everyday compressor. No saturation, no vintage emulation. You compress by moving lines over a live picture of your audio.",
-  "release_id": 464089616,
-  "updated": "2026-11-30T23:53:11Z",
+  "release_id": 480434802,
+  "updated": "2026-12-13T13:17:47Z",
   "first_seen": "2026-11-30T23:53:11Z",
   "changes": [
+   {
+    "date": "2026-12-13T08:13:52-05:00",
+    "text": "StageDeck dark blue colour scheme + round slider handles"
+   },
    {
     "date": "2026-11-17T20:07:34-05:00",
     "text": "LineComp: clean line-based compressor VST3"
