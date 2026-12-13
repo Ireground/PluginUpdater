@@ -10,7 +10,7 @@ A 16-pad drum sampler (VST3) with a sample cloud like XLN XO / Algonaut Atlas, a
 
 <img src="catalog/shots/DreamDrums.png" alt="DreamDrums" width="640">
 
-[Repo](https://github.com/Ireground/DreamDrums) · [Download](https://github.com/Ireground/DreamDrums/releases/download/latest/DreamDrums-VST3.zip) · last build 2026-11-30
+[Repo](https://github.com/Ireground/DreamDrums) · [Download](https://github.com/Ireground/DreamDrums/releases/download/latest/DreamDrums-VST3.zip) · last build 2026-12-13
 
 ### HatsOff
 

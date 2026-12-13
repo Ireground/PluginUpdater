@@ -84,10 +84,14 @@
   ],
   "kind": "Instrument",
   "desc": "A 16-pad drum sampler (VST3) with a sample cloud like XLN XO / Algonaut Atlas, a step sequencer, one-click multi-out routing for REAPER (like Sitala), MIDI clip drag-out and sample embedding.",
-  "release_id": 464089474,
-  "updated": "2026-11-30T23:52:59Z",
+  "release_id": 480137084,
+  "updated": "2026-12-13T06:02:33Z",
   "first_seen": "2026-11-30T23:52:59Z",
   "changes": [
+   {
+    "date": "2026-12-13T00:59:07-05:00",
+    "text": "Pads MPC layout, loaded-only sequencer lanes, new step clicks, per-pad envelopes, random strength/scope, saved maps"
+   },
    {
     "date": "2026-11-23T21:53:24-05:00",
     "text": "Fix MSVC build (nested lambda capture)"
