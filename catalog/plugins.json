@@ -61,10 +61,14 @@
   ],
   "kind": "MIDI tool",
   "desc": "Give it a melody, get chords that fit it. Pick a mode (major, minor, dorian, phrygian, lydian, mixolydian, harmonic minor) and a mood (uplifting, epic, happy, sad, melancholic, dark, dreamy, tense), then drag the chords onto a REAPER track.",
-  "release_id": 464088824,
-  "updated": "2026-11-30T23:52:11Z",
+  "release_id": 480453406,
+  "updated": "2026-12-13T13:39:52Z",
   "first_seen": "2026-11-30T23:52:11Z",
   "changes": [
+   {
+    "date": "2026-12-13T08:36:01-05:00",
+    "text": "StageDeck dark blue colour scheme + round slider handles"
+   },
    {
     "date": "2026-11-22T15:49:20-05:00",
     "text": "ChordDeck: melody-to-chords VST3 with moods, modes, swaps and drag to track"

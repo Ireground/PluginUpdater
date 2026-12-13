@@ -252,7 +252,7 @@ Give it a melody, get chords that fit it. Pick a mode (major, minor, dorian, phr
 
 <img src="catalog/shots/ChordDeck.png" alt="ChordDeck" width="640">
 
-[Repo](https://github.com/Ireground/ChordDeck) · [Download](https://github.com/Ireground/ChordDeck/releases/download/latest/ChordDeck-VST3.zip) · last build 2026-11-30
+[Repo](https://github.com/Ireground/ChordDeck) · [Download](https://github.com/Ireground/ChordDeck/releases/download/latest/ChordDeck-VST3.zip) · last build 2026-12-13
 
 ### Drum Pattern Generator
 
