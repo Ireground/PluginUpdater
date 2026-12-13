@@ -180,11 +180,15 @@
    "EchoGrid"
   ],
   "kind": "Effect",
-  "desc": "Sequencer delay VST3 (port of the EchoGrid JSFX in jsfx/), in the HatsOff look.",
-  "release_id": 464088472,
-  "updated": "2026-11-30T23:51:41Z",
+  "desc": "Sequencer delay VST3 (port of the EchoGrid JSFX in jsfx/), in the StageDeck colour scheme (dark blue, FabFilter Pro-R-like).",
+  "release_id": 480149015,
+  "updated": "2026-12-13T06:24:44Z",
   "first_seen": "2026-11-30T23:51:41Z",
   "changes": [
+   {
+    "date": "2026-12-13T01:21:50-05:00",
+    "text": "GUI: switch to StageDeck colour scheme (colours only, no functional changes)"
+   },
    {
     "date": "2026-11-17T19:28:54-05:00",
     "text": "Remember window size when switching between plugins"

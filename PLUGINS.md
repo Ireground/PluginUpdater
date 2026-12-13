@@ -88,11 +88,11 @@ Sidechain-style volume ducking with a shape you move by dragging, in the spirit 
 
 ### EchoGrid
 
-Sequencer delay VST3 (port of the EchoGrid JSFX in jsfx/), in the HatsOff look.
+Sequencer delay VST3 (port of the EchoGrid JSFX in jsfx/), in the StageDeck colour scheme (dark blue, FabFilter Pro-R-like).
 
 <img src="catalog/shots/EchoGrid.png" alt="EchoGrid" width="640">
 
-[Repo](https://github.com/Ireground/EchoGrid) · [Download](https://github.com/Ireground/EchoGrid/releases/download/latest/EchoGrid-VST3.zip) · last build 2026-11-30
+[Repo](https://github.com/Ireground/EchoGrid) · [Download](https://github.com/Ireground/EchoGrid/releases/download/latest/EchoGrid-VST3.zip) · last build 2026-12-13
 
 ### EnergyAnalyzer
 
