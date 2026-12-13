@@ -708,10 +708,14 @@
   ],
   "kind": "Instrument",
   "desc": "A simple go-to supersaw synth (VST3), built on the Roland JP-8000 supersaw algorithm.",
-  "release_id": 480228861,
-  "updated": "2026-12-13T08:41:27Z",
+  "release_id": 480238390,
+  "updated": "2026-12-13T08:57:08Z",
   "first_seen": "2026-11-30T23:53:26Z",
   "changes": [
+   {
+    "date": "2026-12-13T03:53:09-05:00",
+    "text": "Shorter 'State Var' label so it fits the Model box"
+   },
    {
     "date": "2026-12-13T03:38:09-05:00",
     "text": "MultiFilter engine per voice (5 models, 6/12/24 dB, anti-aliased drive), noise oscillator, LFO with 2 targets, oversampling Off/2x/4x/8x with separate Live and Render settings; old projects keep their sound"
