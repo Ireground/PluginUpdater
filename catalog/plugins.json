@@ -27,6 +27,29 @@
   "download": "https://github.com/Ireground/AutoTame/releases/download/latest/AutoTame-VST3.zip"
  },
  {
+  "repo": "BassFixXL",
+  "name": "BassFix XL",
+  "names": [
+   "BassFix XL"
+  ],
+  "kind": "Effect",
+  "desc": "The bigger BassFix: a pitch-aware bass fixer that evens out every note of a bass line. Low notes stop booming, high notes get their body back, and the bass stays audible on small speakers.",
+  "release_id": 481462702,
+  "updated": "2026-12-14T10:30:15Z",
+  "first_seen": "2026-12-14T10:30:15Z",
+  "changes": [
+   {
+    "date": "2026-12-14T05:27:00-05:00",
+    "text": "BassFix XL 1.0: MIDI/audio pitch, Quick bands, dynamic Level (Follow/Learn/Draw), Sub layer, phase-locked Harmonics, Grit with live/render oversampling, Cobalt skin"
+   }
+  ],
+  "shots": [
+   "BassFix-XL.png"
+  ],
+  "url": "https://github.com/Ireground/BassFixXL",
+  "download": "https://github.com/Ireground/BassFixXL/releases/download/latest/BassFixXL-VST3.zip"
+ },
+ {
   "repo": "BassFixDeck",
   "name": "BassFixDeck",
   "names": [

@@ -1,6 +1,6 @@
 # My plugins
 
-All 35 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
+All 36 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
 
 ## Instruments (9)
 
@@ -76,7 +76,7 @@ The "I have a few minutes" transition synth (VST3 instrument), between SweepLab 
 
 [Repo](https://github.com/Ireground/SweepLabXL) · [Download](https://github.com/Ireground/SweepLabXL/releases/download/latest/SweepLabXL-VST3.zip) · last build 2026-12-13
 
-## Effects (21)
+## Effects (22)
 
 ### AutoTame
 
@@ -85,6 +85,14 @@ Automatic vocal resonance tamer (VST3). It listens to a vocal, works out what ne
 <img src="catalog/shots/AutoTame.png" alt="AutoTame" width="640">
 
 [Repo](https://github.com/Ireground/AutoTame) · [Download](https://github.com/Ireground/AutoTame/releases/download/latest/AutoTame-VST3.zip) · last build 2026-12-13
+
+### BassFix XL
+
+The bigger BassFix: a pitch-aware bass fixer that evens out every note of a bass line. Low notes stop booming, high notes get their body back, and the bass stays audible on small speakers.
+
+<img src="catalog/shots/BassFix-XL.png" alt="BassFix XL" width="640">
+
+[Repo](https://github.com/Ireground/BassFixXL) · [Download](https://github.com/Ireground/BassFixXL/releases/download/latest/BassFixXL-VST3.zip) · last build 2026-12-14
 
 ### BassFixDeck
 
