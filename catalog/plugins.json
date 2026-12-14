@@ -877,10 +877,14 @@
   ],
   "kind": "Effect",
   "desc": "Place a sound in a 3D room by dragging its icon. StageDeck sets the panning, EQ, level, early reflections and reverb automatically.",
-  "release_id": 464086136,
-  "updated": "2026-11-30T23:48:08Z",
+  "release_id": 481307490,
+  "updated": "2026-12-14T08:29:33Z",
   "first_seen": "2026-11-30T23:48:08Z",
   "changes": [
+   {
+    "date": "2026-12-14T03:23:08-05:00",
+    "text": "Left/Right and Distance sliders on the GUI; HEIGHT label; shared skin system (Midnight / Silver / Crimson) synced across all Ireground plugins"
+   },
    {
     "date": "2026-11-23T13:02:35-05:00",
     "text": "Fix stale position flash (Send): gestured, change-only host edits for Link Room and dragging; double-click resets to front centre"
@@ -896,10 +900,6 @@
    {
     "date": "2026-11-22T20:26:30-05:00",
     "text": "CI: use the runner's installed Visual Studio"
-   },
-   {
-    "date": "2026-11-22T20:22:18-05:00",
-    "text": "StageDeck v1: 3D placement VST3 (auto pan/EQ/reflections/reverb), shared stage, Pro-R style resizable GUI"
    }
   ],
   "shots": [

@@ -210,7 +210,7 @@ Place a sound in a 3D room by dragging its icon. StageDeck sets the panning, EQ,
 
 <img src="catalog/shots/StageDeck-Send.png" alt="StageDeck + StageDeck Send" width="640">
 
-[Repo](https://github.com/Ireground/StageDeck) · [Download](https://github.com/Ireground/StageDeck/releases/download/latest/StageDeck-VST3.zip) · last build 2026-11-30
+[Repo](https://github.com/Ireground/StageDeck) · [Download](https://github.com/Ireground/StageDeck/releases/download/latest/StageDeck-VST3.zip) · last build 2026-12-14
 
 ### SynthTame
 
