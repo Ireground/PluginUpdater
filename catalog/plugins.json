@@ -189,10 +189,14 @@
   ],
   "kind": "Effect",
   "desc": "Sequencer delay VST3 (port of the EchoGrid JSFX in jsfx/), in the StageDeck colour scheme (dark blue, FabFilter Pro-R-like).",
-  "release_id": 480149015,
-  "updated": "2026-12-13T06:24:44Z",
+  "release_id": 481349009,
+  "updated": "2026-12-14T09:07:37Z",
   "first_seen": "2026-11-30T23:51:41Z",
   "changes": [
+   {
+    "date": "2026-12-14T04:03:56-05:00",
+    "text": "Theme panel (shared Ireground theme: Midnight/Silver/Crimson skins + brightness, accent, background tint, tint strength; synced across plugins); round slider handles"
+   },
    {
     "date": "2026-12-13T01:21:50-05:00",
     "text": "GUI: switch to StageDeck colour scheme (colours only, no functional changes)"

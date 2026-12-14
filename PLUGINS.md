@@ -108,7 +108,7 @@ Sequencer delay VST3 (port of the EchoGrid JSFX in jsfx/), in the StageDeck colo
 
 <img src="catalog/shots/EchoGrid.png" alt="EchoGrid" width="640">
 
-[Repo](https://github.com/Ireground/EchoGrid) · [Download](https://github.com/Ireground/EchoGrid/releases/download/latest/EchoGrid-VST3.zip) · last build 2026-12-13
+[Repo](https://github.com/Ireground/EchoGrid) · [Download](https://github.com/Ireground/EchoGrid/releases/download/latest/EchoGrid-VST3.zip) · last build 2026-12-14
 
 ### EnergyAnalyzer
 
