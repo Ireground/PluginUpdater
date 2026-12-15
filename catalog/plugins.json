@@ -34,10 +34,14 @@
   ],
   "kind": "Effect",
   "desc": "The bigger BassFix: a pitch-aware bass fixer that evens out every note of a bass line. Low notes stop booming, high notes get their body back, and the bass stays audible on small speakers.",
-  "release_id": 481462702,
-  "updated": "2026-12-14T10:30:15Z",
+  "release_id": 482887345,
+  "updated": "2026-12-15T08:28:37Z",
   "first_seen": "2026-12-14T10:30:15Z",
   "changes": [
+   {
+    "date": "2026-12-15T03:25:18-05:00",
+    "text": "BassFix XL 1.0.1: Level no longer cuts too much for the first ~10 s of playback/render; Focus, Harm Tone, Warmth and Drive glide instead of clicking"
+   },
    {
     "date": "2026-12-14T05:27:00-05:00",
     "text": "BassFix XL 1.0: MIDI/audio pitch, Quick bands, dynamic Level (Follow/Learn/Draw), Sub layer, phase-locked Harmonics, Grit with live/render oversampling, Cobalt skin"
@@ -1029,10 +1033,14 @@
   ],
   "kind": "Effect",
   "desc": "A one-style saturation VST3: a two-stage tube preamp in the spirit of a 1950s tape machine's record/playback amplifier (the \"A\" flavour). It isn't a tape model: no tape compression, no hiss, no head bump. It's just the tube preamp: warm 2nd-harmonic richness that makes sounds pop forward, and smoother highs as you push it.",
-  "release_id": 480265992,
-  "updated": "2026-12-13T09:39:10Z",
+  "release_id": 483015320,
+  "updated": "2026-12-15T10:10:07Z",
   "first_seen": "2026-11-30T23:53:30Z",
   "changes": [
+   {
+    "date": "2026-12-15T05:05:57-05:00",
+    "text": "TubeLift 1.1: new FULL sound (second tube works against the first: louder and fuller at the same peak, open top end), CLASSIC keeps the 1.0 sound, click-free controls, same latency live and render, skins and theme panel"
+   },
    {
     "date": "2026-12-13T04:35:09-05:00",
     "text": "Anti-aliased tube stages, Off/2x/4x/8x oversampling with separate Live and Render settings, StageDeck colour scheme"

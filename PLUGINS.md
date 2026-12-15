@@ -92,7 +92,7 @@ The bigger BassFix: a pitch-aware bass fixer that evens out every note of a bass
 
 <img src="catalog/shots/BassFix-XL.png" alt="BassFix XL" width="640">
 
-[Repo](https://github.com/Ireground/BassFixXL) · [Download](https://github.com/Ireground/BassFixXL/releases/download/latest/BassFixXL-VST3.zip) · last build 2026-12-14
+[Repo](https://github.com/Ireground/BassFixXL) · [Download](https://github.com/Ireground/BassFixXL/releases/download/latest/BassFixXL-VST3.zip) · last build 2026-12-15
 
 ### BassFixDeck
 
@@ -234,7 +234,7 @@ A one-style saturation VST3: a two-stage tube preamp in the spirit of a 1950s ta
 
 <img src="catalog/shots/TubeLift.png" alt="TubeLift" width="640">
 
-[Repo](https://github.com/Ireground/TubeLift) · [Download](https://github.com/Ireground/TubeLift/releases/download/latest/TubeLift-VST3.zip) · last build 2026-12-13
+[Repo](https://github.com/Ireground/TubeLift) · [Download](https://github.com/Ireground/TubeLift/releases/download/latest/TubeLift-VST3.zip) · last build 2026-12-15
 
 ### UtilDeck
 
