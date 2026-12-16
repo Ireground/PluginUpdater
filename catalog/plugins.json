@@ -561,10 +561,18 @@
   ],
   "kind": "Effect",
   "desc": "A plugin host you wire like Bitwig's The Grid. Load your own VST3s as boxes, then drag wires from outputs to inputs. Everything is stereo.",
-  "release_id": 479522270,
-  "updated": "2026-12-12T14:03:25Z",
+  "release_id": 484710241,
+  "updated": "2026-12-16T11:43:43Z",
   "first_seen": "2026-12-11T20:05:14Z",
   "changes": [
+   {
+    "date": "2026-12-16T06:39:37-05:00",
+    "text": "1.1.1: Shift = fine-tune on Macro, Master and Start controls too, ten times finer everywhere, no jump when pressed mid-drag"
+   },
+   {
+    "date": "2026-12-16T06:35:40-05:00",
+    "text": "1.1: wire pan (balance) and split into left + right, insert on wires and connect next to pins on release, Multiband, Mixer, colour code, skins (Grid, Midnight, Silver, Graphite) + theme panel"
+   },
    {
     "date": "2026-12-12T09:00:40-05:00",
     "text": "Hide JUCE's MIDI CC helper parameters from the Assign menu"
@@ -576,14 +584,6 @@
    {
     "date": "2026-12-11T16:45:38-05:00",
     "text": "Bitwig-style pins (one per wire + a free one), bigger pin hit area, compact boxes, spacebar passes to REAPER from plugin windows, window size remembered"
-   },
-   {
-    "date": "2026-12-11T15:13:06-05:00",
-    "text": "Top bar: keep button labels readable at small window sizes"
-   },
-   {
-    "date": "2026-12-11T15:01:57-05:00",
-    "text": "Fix MSVC lambda captures"
    }
   ],
   "shots": [

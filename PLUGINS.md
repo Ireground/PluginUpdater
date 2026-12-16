@@ -176,7 +176,7 @@ A plugin host you wire like Bitwig's The Grid. Load your own VST3s as boxes, the
 
 <img src="catalog/shots/PlugRack.png" alt="PlugRack" width="640">
 
-[Repo](https://github.com/Ireground/PlugRack) · [Download](https://github.com/Ireground/PlugRack/releases/download/latest/PlugRack-VST3.zip) · last build 2026-12-12
+[Repo](https://github.com/Ireground/PlugRack) · [Download](https://github.com/Ireground/PlugRack/releases/download/latest/PlugRack-VST3.zip) · last build 2026-12-16
 
 ### QuickDelay
 
