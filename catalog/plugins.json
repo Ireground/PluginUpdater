@@ -561,10 +561,14 @@
   ],
   "kind": "Effect",
   "desc": "A plugin host you wire like Bitwig's The Grid. Load your own VST3s as boxes, then drag wires from outputs to inputs. Everything is stereo.",
-  "release_id": 484939364,
-  "updated": "2026-12-16T14:32:37Z",
+  "release_id": 485087758,
+  "updated": "2026-12-16T16:11:43Z",
   "first_seen": "2026-12-11T20:05:14Z",
   "changes": [
+   {
+    "date": "2026-12-16T11:08:13-05:00",
+    "text": "2.1: LFO Ramp Start (Notes, Play, Audio, Bars); fix: control wires can be unplugged from either end and with Disconnect all wires; one output pin per control wire"
+   },
    {
     "date": "2026-12-16T09:29:18-05:00",
     "text": "Fix Windows build"
@@ -580,10 +584,6 @@
    {
     "date": "2026-12-16T07:59:11-05:00",
     "text": "1.2: undo/redo (Ctrl+Z/Y stay in PlugRack) and Clear, lasso select, quick rename, left/right levels, second wire makes an L/R pair, Multiband with one input per band + Mix"
-   },
-   {
-    "date": "2026-12-16T06:39:37-05:00",
-    "text": "1.1.1: Shift = fine-tune on Macro, Master and Start controls too, ten times finer everywhere, no jump when pressed mid-drag"
    }
   ],
   "shots": [
