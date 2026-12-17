@@ -150,10 +150,14 @@
   ],
   "kind": "Instrument",
   "desc": "A slice sampler where every chord plays the next slice, so one flat note becomes a whole harmony. VST3 for Windows, made for REAPER and PlugRack.",
-  "release_id": 486343835,
-  "updated": "2026-12-17T12:34:34Z",
+  "release_id": 486484933,
+  "updated": "2026-12-17T14:16:29Z",
   "first_seen": "2026-12-17T12:25:41Z",
   "changes": [
+   {
+    "date": "2026-12-17T09:13:14-05:00",
+    "text": "1.1: fades per slice, up to 3 stops for Ping pong and Loop (in order or random), bounce speed per slice, smooth turns without pops"
+   },
    {
     "date": "2026-12-17T07:30:21-05:00",
     "text": "Windows font: title no longer cut off"
