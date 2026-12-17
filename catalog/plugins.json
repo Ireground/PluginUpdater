@@ -544,12 +544,16 @@
    "SuperOsc"
   ],
   "kind": "Effect",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "desc": "Three simple VST3 modules for building transitions in PlugRack: - Noise: white, pink or brown noise, stereo or mono, with width - SuperOsc: saw/square supersaw with up to 16 voices, played by the track's MIDI - MultiFilter: Moog Ladder, Sallen-Key, State Variable, Acid (303-style) and Scream (MS-20-style) filters at 6, 12 or 24 dB",
-  "release_id": 486808469,
-  "updated": "2026-12-17T18:04:07Z",
+  "release_id": 486865057,
+  "updated": "2026-12-17T18:50:19Z",
   "first_seen": "2026-12-12T14:09:41Z",
   "changes": [
+   {
+    "date": "2026-12-17T13:40:45-05:00",
+    "text": "1.1.1: version number shown under the plugin's name"
+   },
    {
     "date": "2026-12-17T12:56:31-05:00",
     "text": "1.1: MultiFilter without crackle (PlugRack's cleaner resonance, smooth sweeps, no pop when Drive leaves 0); skins (Midnight, Silver, Graphite, Simple) and theme panel shared with the other plugins, plus PlugRack's Grid"
@@ -565,10 +569,6 @@
    {
     "date": "2026-12-13T02:39:49-05:00",
     "text": "MultiFilter: safety ceiling is now perfectly linear below 0 dBFS (no added distortion at normal levels)"
-   },
-   {
-    "date": "2026-12-13T01:42:39-05:00",
-    "text": "MultiFilter: Acid (diode ladder, 303-style) and Scream (MS-20-style, self-oscillating) types, 6/12/24 dB slopes for every type, 4x oversampling"
    }
   ],
   "shots": [
@@ -822,12 +822,16 @@
    "SawDeck"
   ],
   "kind": "Instrument",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "desc": "A simple go-to supersaw synth (VST3), built on the Roland JP-8000 supersaw algorithm.",
-  "release_id": 486804098,
-  "updated": "2026-12-17T18:00:44Z",
+  "release_id": 486859816,
+  "updated": "2026-12-17T18:45:46Z",
   "first_seen": "2026-11-30T23:53:26Z",
   "changes": [
+   {
+    "date": "2026-12-17T13:40:43-05:00",
+    "text": "1.1.1: version number shown under the plugin's name"
+   },
    {
     "date": "2026-12-17T12:56:26-05:00",
     "text": "1.1: no more crackle at high resonance (PlugRack's cleaner filters), smooth filter sweeps; skins (Midnight, Silver, Graphite, Simple) and theme panel shared with the other plugins, plus its own JP look"
@@ -843,10 +847,6 @@
    {
     "date": "2026-11-18T13:43:06-05:00",
     "text": "Build VST3 only (drop standalone)"
-   },
-   {
-    "date": "2026-11-18T13:30:25-05:00",
-    "text": "SawDeck: JP-8000 style supersaw synth (VST3 + standalone)"
    }
   ],
   "shots": [
@@ -1016,12 +1016,16 @@
    "SweepLab"
   ],
   "kind": "Instrument",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "desc": "A simple transition synth (VST3 instrument) for risers, downers, sweeps and wobbles. It's the small version of a PlugRack transition setup in one plugin Osc lane, Noise lane, Filters.",
-  "release_id": 486804996,
-  "updated": "2026-12-17T18:01:24Z",
+  "release_id": 486857318,
+  "updated": "2026-12-17T18:43:35Z",
   "first_seen": "2026-12-13T11:14:31Z",
   "changes": [
+   {
+    "date": "2026-12-17T13:40:39-05:00",
+    "text": "1.1.1: version number shown under the plugin's name"
+   },
    {
     "date": "2026-12-17T12:56:22-05:00",
     "text": "1.1: no more crackle at high resonance (PlugRack's cleaner filters), smoother filter knobs; skins (Midnight, Silver, Graphite, Simple) and theme panel shared with the other plugins"
@@ -1048,12 +1052,16 @@
    "SweepLabXL"
   ],
   "kind": "Instrument",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "desc": "The \"I have a few minutes\" transition synth (VST3 instrument), between SweepLab (quick) and PlugRack (rabbit hole): - Four lanes side by side: Osc 1, Osc 2, Noise 1, Noise 2, each with its own filter underneath - Mini mixer: level, on/off and a meter for every lane in one strip - Copy / paste lanes: right-click a lane title (e.g. copy Osc 1, paste into Osc 2, then change the pitch for a layered fifth) - One LFO per module, 4 macros + Master with Rise / Fall delays, Auto-run, Live/Render oversampling, just like SweepLab - 24 factory presets and it loads SweepLab presets (.sweeplab) into lanes 1",
-  "release_id": 486803704,
-  "updated": "2026-12-17T18:00:30Z",
+  "release_id": 486859955,
+  "updated": "2026-12-17T18:45:52Z",
   "first_seen": "2026-12-13T12:22:40Z",
   "changes": [
+   {
+    "date": "2026-12-17T13:40:41-05:00",
+    "text": "1.1.1: version number shown under the plugin's name"
+   },
    {
     "date": "2026-12-17T12:56:24-05:00",
     "text": "1.1: no more crackle at high resonance (PlugRack's cleaner filters), smoother filter knobs; skins (Midnight, Silver, Graphite, Simple) and theme panel shared with the other plugins"

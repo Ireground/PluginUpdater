@@ -44,7 +44,7 @@ The simplest drum machine: load it and four samples are ready to play. No huntin
 
 [Repo](https://github.com/Ireground/QuickDrums) · [Download](https://github.com/Ireground/QuickDrums/releases/download/latest/QuickDrums-VST3.zip) · last build 2026-12-12
 
-### SawDeck 1.1.0
+### SawDeck 1.1.1
 
 A simple go-to supersaw synth (VST3), built on the Roland JP-8000 supersaw algorithm.
 
@@ -68,7 +68,7 @@ A simple VST3 slice sampler, modeled on Ableton's Simpler.
 
 [Repo](https://github.com/Ireground/SliceDeck) · [Download](https://github.com/Ireground/SliceDeck/releases/download/latest/SliceDeck-VST3.zip) · last build 2026-12-13
 
-### SweepLab 1.1.0
+### SweepLab 1.1.1
 
 A simple transition synth (VST3 instrument) for risers, downers, sweeps and wobbles. It's the small version of a PlugRack transition setup in one plugin Osc lane, Noise lane, Filters.
 
@@ -76,7 +76,7 @@ A simple transition synth (VST3 instrument) for risers, downers, sweeps and wobb
 
 [Repo](https://github.com/Ireground/SweepLab) · [Download](https://github.com/Ireground/SweepLab/releases/download/latest/SweepLab-VST3.zip) · last build 2026-12-17
 
-### SweepLabXL 1.1.0
+### SweepLabXL 1.1.1
 
 The "I have a few minutes" transition synth (VST3 instrument), between SweepLab (quick) and PlugRack (rabbit hole): - Four lanes side by side: Osc 1, Osc 2, Noise 1, Noise 2, each with its own filter underneath - Mini mixer: level, on/off and a meter for every lane in one strip - Copy / paste lanes: right-click a lane title (e.g. copy Osc 1, paste into Osc 2, then change the pitch for a layered fifth) - One LFO per module, 4 macros + Master with Rise / Fall delays, Auto-run, Live/Render oversampling, just like SweepLab - 24 factory presets and it loads SweepLab presets (.sweeplab) into lanes 1
 
@@ -166,7 +166,7 @@ A very simple, very clean everyday compressor. No saturation, no vintage emulati
 
 [Repo](https://github.com/Ireground/LineComp) · [Download](https://github.com/Ireground/LineComp/releases/download/latest/LineComp-VST3.zip) · last build 2026-12-13
 
-### MultiFilter + Noise + SuperOsc 1.1.0
+### MultiFilter + Noise + SuperOsc 1.1.1
 
 Three simple VST3 modules for building transitions in PlugRack: - Noise: white, pink or brown noise, stereo or mono, with width - SuperOsc: saw/square supersaw with up to 16 voices, played by the track's MIDI - MultiFilter: Moog Ladder, Sallen-Key, State Variable, Acid (303-style) and Scream (MS-20-style) filters at 6, 12 or 24 dB
 
