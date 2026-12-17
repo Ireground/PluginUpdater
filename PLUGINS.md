@@ -50,7 +50,7 @@ A simple go-to supersaw synth (VST3), built on the Roland JP-8000 supersaw algor
 
 <img src="catalog/shots/SawDeck.png" alt="SawDeck" width="640">
 
-[Repo](https://github.com/Ireground/SawDeck) · [Download](https://github.com/Ireground/SawDeck/releases/download/latest/SawDeck-VST3.zip) · last build 2026-12-13
+[Repo](https://github.com/Ireground/SawDeck) · [Download](https://github.com/Ireground/SawDeck/releases/download/latest/SawDeck-VST3.zip) · last build 2026-12-17
 
 ### SimplySynthy
 
@@ -74,7 +74,7 @@ A simple transition synth (VST3 instrument) for risers, downers, sweeps and wobb
 
 <img src="catalog/shots/SweepLab.png" alt="SweepLab" width="640">
 
-[Repo](https://github.com/Ireground/SweepLab) · [Download](https://github.com/Ireground/SweepLab/releases/download/latest/SweepLab-VST3.zip) · last build 2026-12-13
+[Repo](https://github.com/Ireground/SweepLab) · [Download](https://github.com/Ireground/SweepLab/releases/download/latest/SweepLab-VST3.zip) · last build 2026-12-17
 
 ### SweepLabXL
 
@@ -82,7 +82,7 @@ The "I have a few minutes" transition synth (VST3 instrument), between SweepLab 
 
 <img src="catalog/shots/SweepLabXL.png" alt="SweepLabXL" width="640">
 
-[Repo](https://github.com/Ireground/SweepLabXL) · [Download](https://github.com/Ireground/SweepLabXL/releases/download/latest/SweepLabXL-VST3.zip) · last build 2026-12-13
+[Repo](https://github.com/Ireground/SweepLabXL) · [Download](https://github.com/Ireground/SweepLabXL/releases/download/latest/SweepLabXL-VST3.zip) · last build 2026-12-17
 
 ## Effects (22)
 
@@ -176,7 +176,7 @@ Three simple VST3 modules for building transitions in PlugRack: - Noise: white, 
 
 <img src="catalog/shots/SuperOsc.png" alt="MultiFilter + Noise + SuperOsc" width="640">
 
-[Repo](https://github.com/Ireground/PlugRackModules) · [Download](https://github.com/Ireground/PlugRackModules/releases/download/latest/PlugRackModules-VST3.zip) · last build 2026-12-13
+[Repo](https://github.com/Ireground/PlugRackModules) · [Download](https://github.com/Ireground/PlugRackModules/releases/download/latest/PlugRackModules-VST3.zip) · last build 2026-12-17
 
 ### PlugRack
 

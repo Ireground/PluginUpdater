@@ -528,10 +528,14 @@
   ],
   "kind": "Effect",
   "desc": "Three simple VST3 modules for building transitions in PlugRack: - Noise: white, pink or brown noise, stereo or mono, with width - SuperOsc: saw/square supersaw with up to 16 voices, played by the track's MIDI - MultiFilter: Moog Ladder, Sallen-Key, State Variable, Acid (303-style) and Scream (MS-20-style) filters at 6, 12 or 24 dB",
-  "release_id": 480230244,
-  "updated": "2026-12-13T08:43:48Z",
+  "release_id": 486808469,
+  "updated": "2026-12-17T18:04:07Z",
   "first_seen": "2026-12-12T14:09:41Z",
   "changes": [
+   {
+    "date": "2026-12-17T12:56:31-05:00",
+    "text": "1.1: MultiFilter without crackle (PlugRack's cleaner resonance, smooth sweeps, no pop when Drive leaves 0); skins (Midnight, Silver, Graphite, Simple) and theme panel shared with the other plugins, plus PlugRack's Grid"
+   },
    {
     "date": "2026-12-13T03:38:11-05:00",
     "text": "MultiFilter: Acid resonance calibrated against cutoff/sample-rate ratio (same behaviour at any oversampling)"
@@ -547,10 +551,6 @@
    {
     "date": "2026-12-13T01:42:39-05:00",
     "text": "MultiFilter: Acid (diode ladder, 303-style) and Scream (MS-20-style, self-oscillating) types, 6/12/24 dB slopes for every type, 4x oversampling"
-   },
-   {
-    "date": "2026-12-12T09:00:38-05:00",
-    "text": "Noise, SuperOsc and MultiFilter: PlugRack modules with shared LFO (2 targets), anti-aliased oscillator, 2x filter"
    }
   ],
   "shots": [
@@ -798,10 +798,14 @@
   ],
   "kind": "Instrument",
   "desc": "A simple go-to supersaw synth (VST3), built on the Roland JP-8000 supersaw algorithm.",
-  "release_id": 480238390,
-  "updated": "2026-12-13T08:57:08Z",
+  "release_id": 486804098,
+  "updated": "2026-12-17T18:00:44Z",
   "first_seen": "2026-11-30T23:53:26Z",
   "changes": [
+   {
+    "date": "2026-12-17T12:56:26-05:00",
+    "text": "1.1: no more crackle at high resonance (PlugRack's cleaner filters), smooth filter sweeps; skins (Midnight, Silver, Graphite, Simple) and theme panel shared with the other plugins, plus its own JP look"
+   },
    {
     "date": "2026-12-13T03:53:09-05:00",
     "text": "Shorter 'State Var' label so it fits the Model box"
@@ -983,10 +987,14 @@
   ],
   "kind": "Instrument",
   "desc": "A simple transition synth (VST3 instrument) for risers, downers, sweeps and wobbles. It's the small version of a PlugRack transition setup in one plugin Osc lane, Noise lane, Filters.",
-  "release_id": 480337595,
-  "updated": "2026-12-13T11:23:39Z",
+  "release_id": 486804996,
+  "updated": "2026-12-17T18:01:24Z",
   "first_seen": "2026-12-13T11:14:31Z",
   "changes": [
+   {
+    "date": "2026-12-17T12:56:22-05:00",
+    "text": "1.1: no more crackle at high resonance (PlugRack's cleaner filters), smoother filter knobs; skins (Midnight, Silver, Graphite, Simple) and theme panel shared with the other plugins"
+   },
    {
     "date": "2026-12-13T06:20:00-05:00",
     "text": "Show macro-driven values before audio runs; tidy header (oversampling labels)"
@@ -1010,10 +1018,14 @@
   ],
   "kind": "Instrument",
   "desc": "The \"I have a few minutes\" transition synth (VST3 instrument), between SweepLab (quick) and PlugRack (rabbit hole): - Four lanes side by side: Osc 1, Osc 2, Noise 1, Noise 2, each with its own filter underneath - Mini mixer: level, on/off and a meter for every lane in one strip - Copy / paste lanes: right-click a lane title (e.g. copy Osc 1, paste into Osc 2, then change the pitch for a layered fifth) - One LFO per module, 4 macros + Master with Rise / Fall delays, Auto-run, Live/Render oversampling, just like SweepLab - 24 factory presets and it loads SweepLab presets (.sweeplab) into lanes 1",
-  "release_id": 480386207,
-  "updated": "2026-12-13T12:31:28Z",
+  "release_id": 486803704,
+  "updated": "2026-12-17T18:00:30Z",
   "first_seen": "2026-12-13T12:22:40Z",
   "changes": [
+   {
+    "date": "2026-12-17T12:56:24-05:00",
+    "text": "1.1: no more crackle at high resonance (PlugRack's cleaner filters), smoother filter knobs; skins (Midnight, Silver, Graphite, Simple) and theme panel shared with the other plugins"
+   },
    {
     "date": "2026-12-13T07:27:25-05:00",
     "text": "Wider filter mode box (Band-pass fits), XL spacing"
