@@ -1,6 +1,6 @@
 # My plugins
 
-All 37 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
+All 38 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
 
 ## Instruments (10)
 
@@ -268,7 +268,7 @@ Makes wide synths mono-safe while keeping as much width as possible.
 
 [Repo](https://github.com/Ireground/WideDeck) · [Download](https://github.com/Ireground/WideDeck/releases/download/latest/WideDeck-VST3.zip) · last build 2026-11-30
 
-## MIDI tools (5)
+## MIDI tools (6)
 
 ### ChordDeck 1.0.0
 
@@ -301,6 +301,14 @@ A simple MIDI melody generator: pick a key, scale and complexity, press Generate
 <img src="catalog/shots/Melody-Generator.png" alt="Melody Generator" width="640">
 
 [Repo](https://github.com/Ireground/melody-generator-vst3) · [Download](https://github.com/Ireground/melody-generator-vst3/releases/download/latest/melody-generator-vst3-VST3.zip) · last build 2026-11-30
+
+### OneFingerChords 1.0.0
+
+One key plays a whole chord that fits your scale. A very simple VST3 for starting an idea; put it on a MIDI track before your synth.
+
+<img src="catalog/shots/OneFingerChords.png" alt="OneFingerChords" width="640">
+
+[Repo](https://github.com/Ireground/OneFingerChords) · [Download](https://github.com/Ireground/OneFingerChords/releases/download/latest/OneFingerChords-VST3.zip) · last build 2026-12-17
 
 ### PlugMacroRack 1.1.0
 

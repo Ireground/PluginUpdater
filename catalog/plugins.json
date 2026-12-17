@@ -580,6 +580,30 @@
   "download": "https://github.com/Ireground/PlugRackModules/releases/download/latest/PlugRackModules-VST3.zip"
  },
  {
+  "repo": "OneFingerChords",
+  "name": "OneFingerChords",
+  "names": [
+   "OneFingerChords"
+  ],
+  "kind": "MIDI tool",
+  "version": "1.0.0",
+  "desc": "One key plays a whole chord that fits your scale. A very simple VST3 for starting an idea; put it on a MIDI track before your synth.",
+  "release_id": 487050784,
+  "updated": "2026-12-17T21:26:28Z",
+  "first_seen": "2026-12-17T21:26:28Z",
+  "changes": [
+   {
+    "date": "2026-12-17T16:20:42-05:00",
+    "text": "OneFingerChords 1.0: one key plays a chord in your scale, smooth voice leading, strum and humanize, drag to REAPER"
+   }
+  ],
+  "shots": [
+   "OneFingerChords.png"
+  ],
+  "url": "https://github.com/Ireground/OneFingerChords",
+  "download": "https://github.com/Ireground/OneFingerChords/releases/download/latest/OneFingerChords-VST3.zip"
+ },
+ {
   "repo": "PlugMacroRack",
   "name": "PlugMacroRack",
   "names": [
