@@ -206,7 +206,7 @@ public static class Installer
                 var bundles = Directory.GetDirectories(ex, "*.vst3").Select(x => Path.GetFileName(x)).ToList();
                 if (bundles.Count == 0) throw new Exception("The download didn't contain a VST3 plugin.");
                 var backup = Path.Combine(Backups, it.Repo, Stamp);
-                job.Items.Add(new FileJobItem { Name = it.Repo, SourceDir = ex, TargetDir = st.Vst3Folder, Entries = bundles, BackupDir = backup });
+                job.Items.Add(new FileJobItem { Name = it.Repo, SourceDir = ex, TargetDir = PluginFiles.HomeOf(bundles, st.Vst3Folder), Entries = bundles, BackupDir = backup });
                 map[it.Repo] = (it, bundles, backup);
                 report(it, "Installing…");
             }
@@ -283,7 +283,9 @@ public static class Installer
         }
 
         if (!Directory.Exists(rec.BackupPath)) return "The backup of the previous version is gone.";
-        var target = it.Kind == ItemKind.Plugin ? st.Vst3Folder : rec.Folder;
+        var target = it.Kind == ItemKind.Plugin
+            ? PluginFiles.HomeOf(Directory.EnumerateFileSystemEntries(rec.BackupPath).Select(x => Path.GetFileName(x)), st.Vst3Folder)
+            : rec.Folder;
         if (it.Kind == ItemKind.Portable) { var e = CloseApp(it, target); if (e != null) return e; }
         var entries = it.Kind == ItemKind.Plugin
             ? Directory.EnumerateFileSystemEntries(rec.BackupPath).Select(x => Path.GetFileName(x)).ToList()

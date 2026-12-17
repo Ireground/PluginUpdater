@@ -10,7 +10,7 @@ Go to **Releases** → download `PluginUpdater-Setup-x.y.z.exe` → run it. No a
 ## What it does
 
 - Finds every Ireground repo on GitHub that publishes a Windows build — **new plugins show up by themselves**.
-- **Plugins** section: VST3s, installed into `C:\Program Files\Common Files\VST3` (change it with **VST3 folder…**).
+- **Plugins** section: VST3s, installed into `C:\Program Files\Common Files\VST3` (change it with **VST3 folder…**). Plugins you copied by hand are recognised too, as a folder or as a single `.vst3` file, also in sub-folders.
 - **Apps** section: Cubby, BlendIn, Versecut, WhatYouHear, Quick Mark and PluginUpdater itself.
 - Shows *Installed* vs *Latest* for each, with **Update all** for everything that's ticked.
 - **Tick box** on each row: untick to skip it (skipped items are left out of *Update all*).

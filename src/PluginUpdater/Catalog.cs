@@ -120,9 +120,20 @@ public static class Catalog
             case ItemKind.Plugin:
             {
                 var bundles = it.Bundles.Count > 0 ? it.Bundles : rec?.Bundles ?? new List<string>();
-                bool present = bundles.Count > 0 && bundles.Any(b => Directory.Exists(Path.Combine(st.Vst3Folder, b)));
-                if (!present) { Set(it, ItemStatus.NotInstalled, "Not installed", "—"); return; }
-                if (rec == null) { Set(it, ItemStatus.Unknown, "Installed by hand — update to track it", "unknown"); return; }
+                var found = bundles.Select(b => PluginFiles.Find(st.Vst3Folder, b)).Where(p => p != null).ToList();
+                if (found.Count == 0) { Set(it, ItemStatus.NotInstalled, "Not installed", "—"); return; }
+                // Put there by hand (PluginUpdater always installs folders, so a single file isn't its work):
+                // the build time of the file tells which version it is.
+                if (rec == null || !found.Any(Directory.Exists))
+                {
+                    var built = found.Select(PluginFiles.BuiltUtc).Where(d => d != null).Max();
+                    if (built == null) { Set(it, ItemStatus.Unknown, "Installed by hand — update to track it", "unknown"); return; }
+                    bool current = PluginFiles.IsBuildOf(built.Value, it.PublishedAt);
+                    bool newer = built.Value > it.PublishedAt.ToUniversalTime();
+                    Set(it, current || newer ? ItemStatus.UpToDate : ItemStatus.UpdateAvailable, current || newer ? "Up to date" : "Update available",
+                        current ? it.LatestLabel : built.Value.ToLocalTime().ToString("MMM d, HH:mm"));
+                    return;
+                }
                 bool same = (it.Commit.Length > 0 && rec.Commit.Equals(it.Commit, StringComparison.OrdinalIgnoreCase)) || rec.ReleaseId == it.ReleaseId;
                 Set(it, same ? ItemStatus.UpToDate : ItemStatus.UpdateAvailable, same ? "Up to date" : "Update available", rec.Label);
                 return;
