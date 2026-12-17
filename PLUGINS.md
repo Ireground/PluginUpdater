@@ -1,8 +1,8 @@
 # My plugins
 
-All 36 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
+All 37 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
 
-## Instruments (9)
+## Instruments (10)
 
 ### DreamDrums
 
@@ -11,6 +11,14 @@ A 16-pad drum sampler (VST3) with a sample cloud like XLN XO / Algonaut Atlas, a
 <img src="catalog/shots/DreamDrums.png" alt="DreamDrums" width="640">
 
 [Repo](https://github.com/Ireground/DreamDrums) · [Download](https://github.com/Ireground/DreamDrums/releases/download/latest/DreamDrums-VST3.zip) · last build 2026-12-13
+
+### DreamSampler
+
+A slice sampler where every chord plays the next slice, so one flat note becomes a whole harmony. VST3 for Windows, made for REAPER and PlugRack.
+
+<img src="catalog/shots/DreamSampler.png" alt="DreamSampler" width="640">
+
+[Repo](https://github.com/Ireground/DreamSampler) · [Download](https://github.com/Ireground/DreamSampler/releases/download/latest/DreamSampler-VST3.zip) · last build 2026-12-17
 
 ### HatsOff
 
