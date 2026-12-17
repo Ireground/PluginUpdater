@@ -561,10 +561,14 @@
   ],
   "kind": "Effect",
   "desc": "A plugin host you wire like Bitwig's The Grid. Load your own VST3s as boxes, then drag wires from outputs to inputs. Everything is stereo.",
-  "release_id": 485556625,
-  "updated": "2026-12-16T22:38:27Z",
+  "release_id": 486243836,
+  "updated": "2026-12-17T11:11:57Z",
   "first_seen": "2026-12-11T20:05:14Z",
   "changes": [
+   {
+    "date": "2026-12-17T06:07:40-05:00",
+    "text": "2.4: sidechain input and module, step repeats and scales in the Sequencer, LFO Delay, oscillator swap, wire dots only on hover"
+   },
    {
     "date": "2026-12-16T17:34:28-05:00",
     "text": "2.3: new modules LFO, ADSR, Sequencer and Gate; new template Built-in groove"
@@ -580,10 +584,6 @@
    {
     "date": "2026-12-16T09:29:18-05:00",
     "text": "Fix Windows build"
-   },
-   {
-    "date": "2026-12-16T09:27:01-05:00",
-    "text": "2.0: built-in Saw, Triangle, Square, Noise and Multi Filter, LFO Ramp, Notes, start delays, control wires onto any knob or VST3 parameter, Mixer opened by an LFO (At, Fade, Reverse fall / Fall together), Simple skin"
    }
   ],
   "shots": [
