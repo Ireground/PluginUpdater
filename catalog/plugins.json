@@ -1256,5 +1256,29 @@
   ],
   "url": "https://github.com/Ireground/WideDeck",
   "download": "https://github.com/Ireground/WideDeck/releases/download/latest/WideDeck-VST3.zip"
+ },
+ {
+  "repo": "XYPad",
+  "name": "XYPad",
+  "names": [
+   "XYPad"
+  ],
+  "kind": "MIDI tool",
+  "version": "1.0.0",
+  "desc": "An XY pad for REAPER: put any knob of any plugin on the track on X, another on Y, and move both with the mouse.",
+  "release_id": 488517210,
+  "updated": "2026-12-18T21:51:49Z",
+  "first_seen": "2026-12-18T21:51:49Z",
+  "changes": [
+   {
+    "date": "2026-12-18T16:42:54-05:00",
+    "text": "XY Pad 1.0: assign knobs to X and Y, ranges, three pad sizes, glide, spring back"
+   }
+  ],
+  "shots": [
+   "XYPad.png"
+  ],
+  "url": "https://github.com/Ireground/XYPad",
+  "download": "https://github.com/Ireground/XYPad/releases/download/latest/XYPad-VST3.zip"
  }
 ]

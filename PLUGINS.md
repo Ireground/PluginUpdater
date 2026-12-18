@@ -1,6 +1,6 @@
 # My plugins
 
-All 38 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
+All 39 VST3 plugins, updated automatically when a new plugin or build appears. Install or update them with **PluginUpdater**.
 
 ## Instruments (10)
 
@@ -268,7 +268,7 @@ Makes wide synths mono-safe while keeping as much width as possible.
 
 [Repo](https://github.com/Ireground/WideDeck) · [Download](https://github.com/Ireground/WideDeck/releases/download/latest/WideDeck-VST3.zip) · last build 2026-11-30
 
-## MIDI tools (6)
+## MIDI tools (7)
 
 ### ChordDeck 1.0.0
 
@@ -317,3 +317,11 @@ Bitwig-style macros for REAPER, per plug-in and global. A VST3 that sits on a tr
 <img src="catalog/shots/PlugMacroRack.png" alt="PlugMacroRack" width="640">
 
 [Repo](https://github.com/Ireground/PlugMacroRack) · [Download](https://github.com/Ireground/PlugMacroRack/releases/download/latest/PlugMacroRack-VST3.zip) · last build 2026-12-12
+
+### XYPad 1.0.0
+
+An XY pad for REAPER: put any knob of any plugin on the track on X, another on Y, and move both with the mouse.
+
+<img src="catalog/shots/XYPad.png" alt="XYPad" width="640">
+
+[Repo](https://github.com/Ireground/XYPad) · [Download](https://github.com/Ireground/XYPad/releases/download/latest/XYPad-VST3.zip) · last build 2026-12-18
