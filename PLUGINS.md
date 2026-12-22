@@ -318,10 +318,10 @@ Bitwig-style macros for REAPER, per plug-in and global. A VST3 that sits on a tr
 
 [Repo](https://github.com/Ireground/PlugMacroRack) · [Download](https://github.com/Ireground/PlugMacroRack/releases/download/latest/PlugMacroRack-VST3.zip) · last build 2026-12-12
 
-### XYPad 1.0.0
+### XYPad 1.3.0
 
-An XY pad for REAPER: put any knob of any plugin on the track on X, another on Y, and move both with the mouse.
+An XY pad for REAPER: put any knob of any plugin on the track on X, another on Y, and move both with the mouse, or let the dot move by itself.
 
 <img src="catalog/shots/XYPad.png" alt="XYPad" width="640">
 
-[Repo](https://github.com/Ireground/XYPad) · [Download](https://github.com/Ireground/XYPad/releases/download/latest/XYPad-VST3.zip) · last build 2026-12-18
+[Repo](https://github.com/Ireground/XYPad) · [Download](https://github.com/Ireground/XYPad/releases/download/latest/XYPad-VST3.zip) · last build 2026-12-22

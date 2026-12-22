@@ -1264,12 +1264,24 @@
    "XYPad"
   ],
   "kind": "MIDI tool",
-  "version": "1.0.0",
-  "desc": "An XY pad for REAPER: put any knob of any plugin on the track on X, another on Y, and move both with the mouse.",
-  "release_id": 488517210,
-  "updated": "2026-12-18T21:51:49Z",
+  "version": "1.3.0",
+  "desc": "An XY pad for REAPER: put any knob of any plugin on the track on X, another on Y, and move both with the mouse, or let the dot move by itself.",
+  "release_id": 492035258,
+  "updated": "2026-12-22T00:02:06Z",
   "first_seen": "2026-12-18T21:51:49Z",
   "changes": [
+   {
+    "date": "2026-12-21T18:57:56-05:00",
+    "text": "XY Pad 1.3: Shape Width and Height, shapes fill their box and stay on the pad"
+   },
+   {
+    "date": "2026-12-21T18:31:50-05:00",
+    "text": "XY Pad 1.2: X and Y macros on the pad's edges, LFOs sweep the full macro, Link messengers not automatable"
+   },
+   {
+    "date": "2026-12-21T17:39:27-05:00",
+    "text": "XY Pad 1.1: Motion (LFO, Bounce, Shape, Draw), restart modes, path preview on the pad"
+   },
    {
     "date": "2026-12-18T16:42:54-05:00",
     "text": "XY Pad 1.0: assign knobs to X and Y, ranges, three pad sizes, glide, spring back"
