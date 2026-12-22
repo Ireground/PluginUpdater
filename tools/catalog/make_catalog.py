@@ -17,7 +17,7 @@ DATA = CAT / "plugins.json"
 TODO = CAT / "todo.json"
 APPS_FILE = CAT / "apps.json"
 # the Windows apps on AppHub: repo -> file to read the version from when the release tag isn't a number
-APPS = {"NiceMoves": None, "PluginUpdater": None, "Versecut": None, "BlendIn": None, "WhatYouHear": None,
+APPS = {"TrimCrop": None, "NiceMoves": None, "PluginUpdater": None, "Versecut": None, "BlendIn": None, "WhatYouHear": None,
         "Cubby": "src/Cubby/Cubby.csproj"}
 RAW = f"https://raw.githubusercontent.com/{OWNER}/PluginUpdater/main/catalog/shots/"
 
